@@ -42,5 +42,5 @@
     "daily": "21:00",
     "weekly": "Sunday 20:00"
   },
-  "$draftReason": "GitHub Actions does not start (startup_failure on every run, 2026-12-02): no CI gate, so nothing auto-publishes. Set blog/telegram mode to \"auto\" once CI runs green."
+  "$draftReason": "GitHub Actions cannot run on this account (billing lock, cannot be fixed). The gates run in the autopilot session and in the Netlify build instead. Set blog/telegram mode to \"auto\" when the owner says so."
 }

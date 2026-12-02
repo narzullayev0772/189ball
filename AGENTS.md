@@ -15,7 +15,7 @@ See `README.md` for commands and where things live.
 | `blog`          | Researching education news/topics and writing original uz + ru posts (MDX, LaTeX math)                     |
 | `seo`           | Auditing (`node .claude/skills/seo/scripts/audit.mjs out`), fixing, submitting and watching search results |
 | `textbooks`     | The textbook catalogue (PDF and other formats) behind subject pages, with licence checks                   |
-| `autopilot`     | The scheduled engine: runs every pipeline, publishes through CI, writes the owner's digest                 |
+| `autopilot`     | The scheduled engine: runs every pipeline, publishes behind the gates, writes the owner's digest           |
 | `social`        | Telegram and Instagram posts and insights                                                                  |
 | `browser`       | Claude in Chrome for dashboards no API covers (Search Console, Yandex, Meta)                               |
 | `teacher-plans` | Calendar-thematic plans for teachers, published at the start of the school year, "this week" all year      |

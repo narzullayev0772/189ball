@@ -6,10 +6,11 @@ Read first: AGENTS.md, docs/content/rules.md
 Scope (files it may touch): docs/tasks/notes/2026-12-02-first-post-facts.md, content/blog/uz/dtm-ball-hisoblash-formulasi.mdx, content/blog/ru/dtm-ball-hisoblash-formulasi.mdx
 Out of scope: everything else; no new dependencies
 Done when:
+
 - [ ] Fact sheet: the DTM scoring rule (questions per block, points per answer, 189 max), the 2026 test dates and result date, each with an official URL (uzbmb.uz / gov.uz/uzbmb / lex.uz) where one exists
 - [ ] uz + ru post, 300–900 words, title ≤ 60, description 120–160, links /ball-hisoblash/
 - [ ] node scripts/content/overlap.mjs passes against every source; pnpm build passes
-Report back: changed files, commands run with results, open questions
+      Report back: changed files, commands run with results, open questions
 
 Status: approved (reviewer round 2) + lead verification done, 2026-12-02
 
@@ -18,6 +19,7 @@ page says (5 subjects, 90 questions, max 189 for 2026/2027); Anhor.uz not added.
 Spot.uz URL added to `sources:` in both posts. Item 4 (opening official pages) still open, for the lead/researcher.
 
 Writer notes (2026-12-02):
+
 - overlap.mjs NOT run: the writer session had no shell tool. Reviewer must run it against every `sources:` URL.
 - No source page was opened by researcher or writer (fact sheet is from search snippets). Reviewer should open
   uzbmb.uz scoring page, gov.uz/edu 142572 and gov.uz/uzbmb 206510 (confirms 15 Aug mandat date) before publishing.
@@ -29,6 +31,7 @@ Writer notes (2026-12-02):
 Reviewer, 2026-12-02. Verdict: **changes requested** (back to writer; item 3 also needs the researcher).
 
 Commands run:
+
 - `pnpm typecheck` pass; `pnpm lint` pass; `pnpm build` pass (MDX guard ok, both locales built at /blog/ and /ru/blog/);
   `pnpm seo` pass; `node .claude/skills/seo/scripts/audit.mjs out` 0 errors, 1 warning (/ru/delete-account/, not this task).
 - `node scripts/content/overlap.mjs content/blog/uz/dtm-ball-hisoblash-formulasi.mdx <url>` for all 9 `sources:` URLs:
@@ -38,6 +41,7 @@ Commands run:
   No source page has been opened by anyone on this task (researcher, writer, reviewer).
 
 Checked and fine:
+
 - Title 45 (uz) / 42 (ru) chars; description 143 (uz) / 131 (ru); body about 460 / 494 words (counted with node).
 - uz: 54 o‘/g‘ with U+2018, no ASCII ' or ʻ; tutuq is U+2019.
 - Worked example: 8+7+9 = 24; 24×1,1 = 26,4; 22×3,1 = 68,2; 18×2,1 = 37,8; sum 132,4. Max 33+93+63 = 189. Correct.
@@ -50,6 +54,7 @@ Checked and fine:
   keep them out of this task's PR or give them their own task and review.
 
 Changes requested:
+
 1. ru: replace Latin "DTM" with "ДТМ" as in locales/ru.ts (title line 2, description line 3, lead line 21, headings
    lines 24 and 37). Also follow locales/ru.ts for the agency: it says "Агентство по оценке знаний и навыков", the post
    says Latin "BMBA"; spell it out on first mention (abbreviation after, if any). Translate the first ru `sources:` name
@@ -77,12 +82,14 @@ Reviewer, 2026-12-02. Verdict: **approved**, with the conditions below for the l
 (opening the official pages) was left to the lead and not judged here.
 
 Commands run:
+
 - `pnpm build` passes (both locales of the post built); `pnpm typecheck` passes; `pnpm lint` passes;
   `node .claude/skills/seo/scripts/audit.mjs out` gives 0 errors and 1 warning (/ru/delete-account/, not this task).
 - `node scripts/content/overlap.mjs ... https://www.spot.uz/oz/2026/08/15/mandat-26/`: **not checkable here (network)**,
   ENOTFOUND www.spot.uz. Same for all 9 earlier sources in round 1. Not counted as a pass.
 
 Round-1 items:
+
 1. Done. ru has 0 Latin "DTM" and 5 "ДТМ" (title, description, lead, two headings); 0 "BMBA". The agency is written
    "Агентство по оценке знаний и навыков" as in locales/ru.ts, and every ru `sources:` name is in Russian.
 2. Done. The lead (uz + ru) now gives the ministry only 5 subjects / 90 questions / 189 max for 2026/2027, which matches
@@ -97,6 +104,7 @@ words. The uz post has 54 o‘/g‘ written with U+2018 and no wrong apostrophes
 correct. uz and ru state the same facts, and every number/date is still in the fact sheet with the same value.
 
 Conditions for the lead before merge:
+
 - Item 4: someone with network access opens uzbmb.uz (scoring page) and gov.uz/uzbmb 206510 and records the result in
   the fact sheet. The mandat.uzbmb.uz / my.uzbmb.uz sentence rests on 206510 alone. The Spot.uz support for 15 August is
   the date in the URL only (from a search snippet).

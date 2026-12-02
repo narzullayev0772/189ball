@@ -1,6 +1,8 @@
 # Netlify builds the static export and serves out/ (see next.config.mjs: output "export").
+# The build runs every gate first (scripts/content/netlify-gate.sh): GitHub Actions can't run on this account,
+# so a commit that fails a check is never deployed.
 [build]
-  command = "pnpm build"
+  command = "bash scripts/content/netlify-gate.sh"
   publish = "out"
 
 [build.environment]
