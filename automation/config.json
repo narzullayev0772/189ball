@@ -5,7 +5,7 @@
   "pipelines": {
     "blog": {
       "enabled": true,
-      "mode": "draft",
+      "mode": "auto",
       "maxPerDay": 2
     },
     "seo": {
@@ -14,9 +14,9 @@
     },
     "telegram": {
       "enabled": true,
-      "mode": "draft",
+      "mode": "auto",
       "maxPerDay": 3,
-      "channel": ""
+      "channel": "@ball189official"
     },
     "instagram": {
       "enabled": false,
@@ -41,6 +41,5 @@
   "digest": {
     "daily": "21:00",
     "weekly": "Sunday 20:00"
-  },
-  "$draftReason": "GitHub Actions cannot run on this account (billing lock, cannot be fixed). The gates run in the autopilot session and in the Netlify build instead. Set blog/telegram mode to \"auto\" when the owner says so."
+  }
 }
