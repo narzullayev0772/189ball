@@ -48,7 +48,8 @@ Never strip a file's original title page, author or publisher.
 ## 5. Publishing is automatic, the owner stays in control
 
 - Content publishes **automatically** when it passes the gates: the reviewer role, the copy check
-  (`scripts/content/overlap.mjs`), and CI on the pull request (typecheck, lint, uz+ru pairs, SEO audit, Lighthouse).
+  (`scripts/content/overlap.mjs`), and the gates the autopilot runs before merging (typecheck, lint, uz+ru pairs, SEO audit, Lighthouse), repeated by
+  the Netlify build (`scripts/content/netlify-gate.sh`). GitHub Actions can't run on this account.
   Nothing reaches `main` any other way.
 - The owner controls everything from `automation/config.json` (pause all, pause one pipeline, `draft` mode = prepare
   but don't publish) and sees every action in the daily digest.

@@ -9,10 +9,10 @@ Read `docs/content/rules.md`: social posts follow the same rules as the site (ow
 
 ## Channels and how we reach them
 
-| Channel                      | Post                                                                                                             | Read stats                                                                                       | Secret                                 |
-| ---------------------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------- |
-| Telegram channel             | `node scripts/social/telegram.mjs --text "<html>" [--photo <url>]`, automatic for new blog posts (`publish.yml`) | View counts are not in the Bot API: use the `browser` skill on `t.me/s/<channel>` (public views) | `TELEGRAM_BOT_TOKEN`                   |
-| Instagram (Business/Creator) | `node scripts/social/instagram.mjs post --image <public url> --caption "…"`                                      | `node scripts/social/instagram.mjs insights --days 7`                                            | `INSTAGRAM_TOKEN` + `userId` in config |
+| Channel                      | Post                                                                                                                                          | Read stats                                                                                       | Secret                                 |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | -------------------------------------- |
+| Telegram channel             | `node scripts/social/telegram.mjs --text "<html>" [--photo <url>]`, run for new blog posts by the autopilot after each merge (`announce.mjs`) | View counts are not in the Bot API: use the `browser` skill on `t.me/s/<channel>` (public views) | `TELEGRAM_BOT_TOKEN`                   |
+| Instagram (Business/Creator) | `node scripts/social/instagram.mjs post --image <public url> --caption "…"`                                                                   | `node scripts/social/instagram.mjs insights --days 7`                                            | `INSTAGRAM_TOKEN` + `userId` in config |
 
 - Always try `--dry-run` first in a new session. Switches, modes and daily limits live in `automation/config.json`; the
   scripts obey them by themselves.

@@ -57,7 +57,7 @@ Then by hand, for pages changed in this run:
   curl -s -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' \
     -d "{\"host\":\"189ball.uz\",\"key\":\"$KEY\",\"urlList\":[\"https://189ball.uz/<path>/\"]}"
   ```
-  Done automatically for new posts by `.github/workflows/publish.yml`. By hand only for URLs that are live (HTTP 200).
+  Done for new posts by the autopilot after each merge (`scripts/social/announce.mjs`). By hand only for URLs that are live (HTTP 200).
 - Google has no ping API for normal pages: the sitemap plus Search Console "Request indexing" (the owner does this) is enough.
 
 ## 5. Watch (weekly; can run as a scheduled task)

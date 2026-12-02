@@ -41,13 +41,13 @@ Everything passes through files, so any agent can pick up where another left off
 
 ## Pipelines
 
-| Job          | Flow                                                                                     |
-| ------------ | ---------------------------------------------------------------------------------------- |
-| Blog post    | researcher → writer → reviewer → CI gate → auto-merge → Telegram + IndexNow              |
-| Subject page | researcher → librarian (books) → frontend-dev (page, once) → reviewer → seo-auditor      |
-| Teacher plan | researcher (official plan + calendar) → librarian → reviewer → owner                     |
-| SEO fix      | seo-auditor → frontend-dev → reviewer → seo-auditor re-checks                            |
-| Weekly       | seo-auditor (rankings, links) + librarian (broken links) → lead reports changes to owner |
+| Job          | Flow                                                                                          |
+| ------------ | --------------------------------------------------------------------------------------------- |
+| Blog post    | researcher → writer → reviewer → gates (session) → merge → Netlify gate → IndexNow + Telegram |
+| Subject page | researcher → librarian (books) → frontend-dev (page, once) → reviewer → seo-auditor           |
+| Teacher plan | researcher (official plan + calendar) → librarian → reviewer → owner                          |
+| SEO fix      | seo-auditor → frontend-dev → reviewer → seo-auditor re-checks                                 |
+| Weekly       | seo-auditor (rankings, links) + librarian (broken links) → lead reports changes to owner      |
 
 ## Ready-made open-source tools the team uses
 

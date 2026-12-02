@@ -81,12 +81,12 @@ Writing rules:
 
 ## 5. Hand over
 
-Commit and publish through the `autopilot` skill (pull request + auto-merge; CI runs the copy check). In `draft` mode
-the PR stays open for the owner. Telegram and IndexNow follow automatically after the merge (`publish.yml`).
+Commit and publish through the `autopilot` skill (pull request; the session runs the gates, including the copy check,
+then merges). In `draft` mode the PR stays open for the owner. IndexNow and Telegram follow after the merge (`announce.mjs`).
 
 ## What a post may contain (enforced by the build)
 
 Markdown, GFM tables, LaTeX math, `<Lead>…</Lead>`, `<AppCta />` and `{/* comments */}`. Nothing else: no `import`,
-no `{expressions}`, no other tags or components. `lib/blog/mdx.tsx` fails the build otherwise, so CI blocks the post.
+no `{expressions}`, no other tags or components. `lib/blog/mdx.tsx` fails the build otherwise, so the gates (and Netlify) block the post.
 Pages: `/blog/<slug>/` and `/ru/blog/<slug>/` (only slugs that exist in both languages are published), RSS at
 `/blog/rss.xml`, each post gets its own `og.png`.

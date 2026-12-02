@@ -18,13 +18,13 @@ secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/co
 
 ## Schedule (Asia/Tashkent)
 
-| When             | Job                                                                          |
-| ---------------- | ---------------------------------------------------------------------------- |
-| Daily 06:10      | Daily run (§1)                                                               |
-| Monday           | Also: textbooks link check; teacher plans "this week" check                  |
-| Sunday 18:40     | Weekly run (§3)                                                              |
-| 15 August        | Teacher plans and textbooks for the new school year                          |
-| After each merge | Telegram post + IndexNow (`.github/workflows/publish.yml`, no Claude needed) |
+| When             | Job                                                                               |
+| ---------------- | --------------------------------------------------------------------------------- |
+| Daily 06:10      | Daily run (§1)                                                                    |
+| Monday           | Also: textbooks link check; teacher plans "this week" check                       |
+| Sunday 18:40     | Weekly run (§3)                                                                   |
+| 15 August        | Teacher plans and textbooks for the new school year                               |
+| After each merge | IndexNow (+ Telegram) via `scripts/social/announce.mjs`, run by this session (§2) |
 
 ## 1. Daily run
 
@@ -33,25 +33,31 @@ secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/co
 | 1     | blog                     | `blog` skill: find today's education news → researcher → writer → reviewer. Run `node scripts/content/overlap.mjs` against every source. |
 | 2     | textbooks / teacherPlans | Only on the days in the schedule below; `textbooks` / `teacher-plans` skills; link checks.                                               |
 | 3     | seo                      | `pnpm seo`; errors become frontend-dev fixes in the same run.                                                                            |
-| 4     | publish                  | One branch `auto/<date>`, one pull request to `main`, then **auto-merge** (below). CI is the gate.                                       |
+| 4     | publish                  | One branch `auto/<date>`, one pull request to `main`, then merge only after the gates pass in this session (§2)                          |
 | 5     | digest                   | Write `automation/digests/<date>.md` and end the session with its summary (the owner reads it in the app).                               |
-
-Telegram posts and IndexNow need no step here: `.github/workflows/publish.yml` does them after the merge.
 
 Work is dispatched through `scripts/agents/dispatch.sh` (other agents first). In a cloud session no external agent is
 installed, so Claude does the work itself (exit 75) and says so in the digest.
 
-## 2. Publishing = pull request + auto-merge
+## 2. Publishing = gates here, then merge, then Netlify
+
+GitHub Actions can't run on the owner's account (billing lock, can't be fixed), so **this session is the CI**:
 
 ```bash
 git checkout -b auto/$(date +%F) && git add -A && git commit -m "auto: <what>" && git push -u origin HEAD
-gh api repos/narzullayev0772/189ball/pulls -f title="auto: <what>" -f head="auto/<date>" -f base=main -f body="<digest summary>"
-gh api -X PUT repos/narzullayev0772/189ball/pulls/<n>/ccr/auto_merge -f merge_method=squash
+gh api repos/narzullayev0772/189ball/pulls -f title="auto: <what>" -f head="auto/$(date +%F)" -f base=main -f body="<digest summary>"
+# The gates: every one must pass, on the PR branch
+pnpm typecheck && pnpm lint && pnpm seo && node scripts/content/check-posts.mjs origin/main
+# Only when they all pass AND the pipeline's mode is "auto":
+gh api -X PUT repos/narzullayev0772/189ball/pulls/<n>/merge -f merge_method=squash
 ```
 
-The PR merges itself only when CI passes (`.github/workflows/ci.yml`: typecheck, lint, copy check, uz+ru pairs,
-SEO audit, Lighthouse SEO 100). If CI fails, read the failure, fix it on the same branch (at most 2 tries), otherwise
-leave the PR open and put it at the top of the digest. Never push to `main` directly, never skip or weaken a check.
+- If a gate fails: fix it on the same branch (at most 2 tries), otherwise leave the PR open and put it at the top of
+  the digest. In `draft` mode, never merge. Never push to `main` directly, never skip or weaken a gate.
+- Netlify then builds `main` with the same checks (`scripts/content/netlify-gate.sh`). If that build fails, the site
+  stays as it was: report it in the digest.
+- After the merge, wait until the new pages answer HTTP 200, then run `node scripts/social/announce.mjs <before> <after>`
+  (IndexNow; Telegram once a token is set up for this session, see the `social` skill).
 
 ## 3. Weekly run (Sunday)
 

@@ -71,7 +71,7 @@ For every delegate's result:
 3. Code tasks: `pnpm typecheck && pnpm lint && pnpm build`, then look at the page (Playwright screenshot, phone width 390 px).
 4. Fix small issues directly; send bigger ones back to the same agent with a precise note.
 5. Merge the task branch into the working branch. **Publishing goes through the `autopilot` skill**
-   (PR + auto-merge behind CI, rules §5).
+   (PR, gates run in the session, then merge; rules §5).
 
 ## 5. Report to the owner
 
