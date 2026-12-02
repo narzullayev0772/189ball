@@ -1,0 +1,83 @@
+---
+name: autopilot
+description: The scheduled engine that runs 189's content and marketing on its own - blog posts, SEO, textbooks, teacher plans, Telegram and Instagram posts, DTM tests - publishes what passes the automatic gates, and sends the owner a daily and weekly digest. Use when a scheduled task fires ("autopilot daily", "autopilot weekly"), when the owner asks "what did the autopilot do", or to pause/resume/change a pipeline ("pause Instagram", "blog to draft mode").
+---
+
+# Autopilot
+
+The owner plans and checks from the Claude mobile app; everything else runs here. Architecture, schedule and
+secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/content/rules.md`. The team: `docs/team.md`.
+
+## 0. Always first
+
+1. Read `automation/config.json`. `paused: true` → write "paused" in the digest and stop. A pipeline with
+   `enabled: false` is skipped. `mode: "draft"` → do the work, open the pull request, but **do not enable auto-merge**
+   and do not post to social networks.
+2. Read the last digest (`automation/digests/`) for unfinished work and owner notes.
+3. Respect limits (`maxPerDay`, `maxPerWeek`), counted in `automation/log/`.
+
+## Schedule (Asia/Tashkent)
+
+| When             | Job                                                                          |
+| ---------------- | ---------------------------------------------------------------------------- |
+| Daily 06:10      | Daily run (§1)                                                               |
+| Monday           | Also: textbooks link check; teacher plans "this week" check                  |
+| Sunday 18:40     | Weekly run (§3)                                                              |
+| 15 August        | Teacher plans and textbooks for the new school year                          |
+| After each merge | Telegram post + IndexNow (`.github/workflows/publish.yml`, no Claude needed) |
+
+## 1. Daily run
+
+| Order | Pipeline                 | Steps                                                                                                                                    |
+| ----- | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| 1     | blog                     | `blog` skill: find today's education news → researcher → writer → reviewer. Run `node scripts/content/overlap.mjs` against every source. |
+| 2     | textbooks / teacherPlans | Only on the days in the schedule below; `textbooks` / `teacher-plans` skills; link checks.                                               |
+| 3     | seo                      | `pnpm seo`; errors become frontend-dev fixes in the same run.                                                                            |
+| 4     | publish                  | One branch `auto/<date>`, one pull request to `main`, then **auto-merge** (below). CI is the gate.                                       |
+| 5     | digest                   | Write `automation/digests/<date>.md` and end the session with its summary (the owner reads it in the app).                               |
+
+Telegram posts and IndexNow need no step here: `.github/workflows/publish.yml` does them after the merge.
+
+Work is dispatched through `scripts/agents/dispatch.sh` (other agents first). In a cloud session no external agent is
+installed, so Claude does the work itself (exit 75) and says so in the digest.
+
+## 2. Publishing = pull request + auto-merge
+
+```bash
+git checkout -b auto/$(date +%F) && git add -A && git commit -m "auto: <what>" && git push -u origin HEAD
+gh api repos/narzullayev0772/189ball/pulls -f title="auto: <what>" -f head="auto/<date>" -f base=main -f body="<digest summary>"
+gh api -X PUT repos/narzullayev0772/189ball/pulls/<n>/ccr/auto_merge -f merge_method=squash
+```
+
+The PR merges itself only when CI passes (`.github/workflows/ci.yml`: typecheck, lint, copy check, uz+ru pairs,
+SEO audit, Lighthouse SEO 100). If CI fails, read the failure, fix it on the same branch (at most 2 tries), otherwise
+leave the PR open and put it at the top of the digest. Never push to `main` directly, never skip or weaken a check.
+
+## 3. Weekly run (Sunday)
+
+- `seo` skill §5: indexing, rankings, broken links → `docs/seo/log.md`.
+- `social` skill: Instagram insights + Telegram stats → what worked, what to post more of.
+- Plan next week: 5–10 topics from search demand and news → `automation/plan.md`. The owner can edit it from the app.
+
+## 4. The digest (what the owner sees)
+
+Short, phone-sized, changes only:
+
+```text
+189 · 2026-12-02 · ✅ 2 posts live · ⚠ 1 needs you
+Published: DTM 2027 sanalari (uz/ru) → Telegram ✓ · IndexNow ✓
+Waiting for you: PR #12 failed copy check twice (source: kun.uz) → rewrite or drop?
+SEO: 14 pages, 0 errors · new: "dtm ball hisoblash" #7 (was #12)
+Agents: Claude did all work (no external agent in cloud)
+Tomorrow: 2 posts planned (automation/plan.md)
+```
+
+## 5. Owner commands (from the app)
+
+| Owner says                         | Do                                                                                                                       |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| "pause everything" / "resume"      | `paused` true/false in `automation/config.json`, commit through a PR with auto-merge                                     |
+| "pause Instagram", "blog to draft" | that pipeline's `enabled` / `mode`                                                                                       |
+| "post about X today"               | add X to the top of `automation/plan.md`                                                                                 |
+| "what happened this week"          | summarise `automation/digests/` and `automation/log/`                                                                    |
+| "undo <post>"                      | PR that removes the post; ask the owner to delete the Telegram message if needed (bots can delete their own within 48 h) |

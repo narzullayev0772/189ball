@@ -1,0 +1,60 @@
+# Netlify builds the static export and serves out/ (see next.config.mjs: output "export").
+[build]
+  command = "pnpm build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Next names the generated Open Graph images without an extension (opengraph-image-<hash>),
+# so the content type cannot be inferred from the file name; social crawlers need image/png.
+# Every page with its own opengraph-image.tsx needs an entry here (the seo skill's audit checks this).
+[[headers]]
+  for = "/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ball-hisoblash/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/ball-hisoblash/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/privacy/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/privacy/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/delete-account/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/delete-account/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/blog/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/blog/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"

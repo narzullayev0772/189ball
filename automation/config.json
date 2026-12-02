@@ -1,0 +1,46 @@
+{
+  "$comment": "The owner's control panel. Every automated job reads this first and does nothing when its switch is off. Change it from the Claude app: \"pause Instagram\", \"blog to draft mode\".",
+  "paused": false,
+  "timezone": "Asia/Tashkent",
+  "pipelines": {
+    "blog": {
+      "enabled": true,
+      "mode": "draft",
+      "maxPerDay": 2
+    },
+    "seo": {
+      "enabled": true,
+      "mode": "auto"
+    },
+    "telegram": {
+      "enabled": true,
+      "mode": "draft",
+      "maxPerDay": 3,
+      "channel": ""
+    },
+    "instagram": {
+      "enabled": false,
+      "mode": "draft",
+      "maxPerDay": 1,
+      "userId": ""
+    },
+    "textbooks": {
+      "enabled": true,
+      "mode": "auto"
+    },
+    "teacherPlans": {
+      "enabled": true,
+      "mode": "auto"
+    },
+    "tests": {
+      "enabled": false,
+      "mode": "draft",
+      "maxPerWeek": 2
+    }
+  },
+  "digest": {
+    "daily": "21:00",
+    "weekly": "Sunday 20:00"
+  },
+  "$draftReason": "GitHub Actions does not start (startup_failure on every run, 2026-12-02): no CI gate, so nothing auto-publishes. Set blog/telegram mode to \"auto\" once CI runs green."
+}

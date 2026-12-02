@@ -1,0 +1,92 @@
+---
+name: blog
+description: Research a topic for abituriyents, pupils or teachers (DTM news, admission dates, exam rules, study tips, school-year news) from open sources such as kun.uz, uzbmb.uz, uzedu.uz and Telegram channels, then write an original summary post for 189ball.uz in uz + ru as MDX (Markdown, LaTeX math allowed). Use when the owner says "write a post", "blog", "yangilik", "summarise the news about…", or for the weekly news round-up.
+---
+
+# Blog: research → own summary → MDX post
+
+Read `docs/content/rules.md` first. The core rule: **we summarise in our own words and link the source; we never copy.**
+
+## 1. Pick the topic
+
+- From the owner's request, or a **news round-up**: the latest items from the sources below that matter to
+  abituriyents, school pupils or teachers. Skip politics, crime and anything not about education.
+- Check `content/blog/` so we don't write about the same thing twice. Update the old post instead (`updated:` field).
+
+## 2. Research
+
+Sources in order of trust (official first):
+
+| Kind                            | Where                                                                                                  |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Exams, admission, results       | uzbmb.uz, gov.uz/uzbmb, my.uzbmb.uz announcements                                                      |
+| Schools, textbooks, school year | uzedu.uz, eduportal.uz                                                                                 |
+| Laws, decrees                   | lex.uz                                                                                                 |
+| News                            | kun.uz (RSS `https://kun.uz/news/rss`), daryo.uz, gazeta.uz, uza.uz                                    |
+| Telegram                        | public channels via `https://t.me/s/<channel>` (web preview); list kept in `content/blog/sources.json` |
+
+- Use WebSearch/WebFetch (or a research subagent per source, see the `orchestrate` skill) to read each source.
+- Collect **facts only** into a scratch note: date, number, rule, who said it, URL. Every fact needs a URL.
+- A fact found only on a news site, when an official source should exist, gets "according to <site>" or is dropped.
+
+## 3. Write
+
+File: `content/blog/<locale>/<slug>.mdx` for `uz` and `ru`. Same `slug` (Latin, kebab-case, from the uz title).
+
+```mdx
+---
+title: "…" # ≤ 60 characters, the main search phrase first
+description: "…" # 120–160 characters, a real summary, not a teaser
+date: 2026-12-02
+updated: 2026-12-02
+tags: [dtm, qabul] # from content/blog/tags.json, add new ones there
+audience: abituriyent # abituriyent | oquvchi | oqituvchi | ota-ona
+sources:
+  - { name: "BMBA", url: "https://…" }
+  - { name: "Kun.uz", url: "https://…" }
+---
+
+<Lead>One-paragraph answer to the headline question.</Lead>
+
+## …(2–5 short sections, question-style headings people actually search)
+
+$$
+\text{Ball} = 1{,}1 \cdot m + 3{,}1 \cdot a + 2{,}1 \cdot b
+$$
+
+<AppCta /> {/* link to the app / calculator, once per post */}
+
+## Manbalar
+
+- [BMBA — …](https://…)
+```
+
+Writing rules:
+
+- 300–900 words. Short paragraphs. Answer the question in the first paragraph.
+- Our own structure and wording (rules §1). Don't follow the source's paragraph order.
+- Math in LaTeX (`$…$` inline, `$$…$$` block). Write plain Markdown when no component is needed (`.md` is fine).
+- Link internally where it really helps: `/ball-hisoblash/`, subject pages, older posts.
+- ru: translate **our** uz text, adapting phrasing for Russian-speaking readers.
+- Printable version (rare, e.g. a formula sheet): also write `content/blog/<locale>/<slug>.tex` and build the PDF with
+  `latexmk -pdf` if it's installed; otherwise tell the owner.
+
+## 4. Self-check before handing over
+
+- [ ] No sentence copied (compare against each source; rules §1)
+- [ ] Every number/date has a source in `sources:`
+- [ ] uz and ru both exist, same slug, same facts
+- [ ] Title ≤ 60, description 120–160 characters
+- [ ] `pnpm build` passes (once the blog route exists; until then validate the frontmatter by hand)
+
+## 5. Hand over
+
+Commit and publish through the `autopilot` skill (pull request + auto-merge; CI runs the copy check). In `draft` mode
+the PR stays open for the owner. Telegram and IndexNow follow automatically after the merge (`publish.yml`).
+
+## What a post may contain (enforced by the build)
+
+Markdown, GFM tables, LaTeX math, `<Lead>…</Lead>`, `<AppCta />` and `{/* comments */}`. Nothing else: no `import`,
+no `{expressions}`, no other tags or components. `lib/blog/mdx.tsx` fails the build otherwise, so CI blocks the post.
+Pages: `/blog/<slug>/` and `/ru/blog/<slug>/` (only slugs that exist in both languages are published), RSS at
+`/blog/rss.xml`, each post gets its own `og.png`.

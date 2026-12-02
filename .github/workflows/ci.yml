@@ -1,0 +1,28 @@
+name: CI
+
+# The automatic publishing gate: a pull request merges to main (and Netlify deploys) only when this passes.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # the post check diffs against main
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm lint
+      - name: Content rules (copy check, uz+ru pairs, lengths)
+        if: github.event_name == 'pull_request'
+        run: node scripts/content/check-posts.mjs origin/${{ github.base_ref }}
+      - name: Build, SEO audit, Lighthouse (SEO must be 100)
+        run: pnpm seo
