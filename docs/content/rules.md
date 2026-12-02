@@ -19,7 +19,7 @@ A skill may add rules; it may never relax these.
 
 - No invented numbers, quotes, people or reviews. Anything not confirmed by a source gets cut.
 - Prefer official sources: uzbmb.uz / gov.uz/uzbmb (exams), uzedu.uz and eduportal.uz (schools, textbooks),
-  lex.uz (laws). News sites (kun.uz, daryo.uz, gazeta.uz) are second-hand; check the official source
+  lex.uz (laws). News sites (kun.uz, daryo.uz, gazeta.uz, talimtelekanali.uz) are second-hand; check the official source
   when it exists.
 - Write a date on every time-bound claim ("2026-yil 14–23-iyul").
 - Do not link to or promote direct competitors (sites selling DTM tests).

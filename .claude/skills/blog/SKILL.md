@@ -23,11 +23,16 @@ Sources in order of trust (official first):
 | Schools, textbooks, school year | uzedu.uz, eduportal.uz                                                                                 |
 | Laws, decrees                   | lex.uz                                                                                                 |
 | News                            | kun.uz (RSS `https://kun.uz/news/rss`), daryo.uz, gazeta.uz, uza.uz                                    |
+| Education news (model source)   | talimtelekanali.uz: newest posts first in `https://talimtelekanali.uz/sitemap.xml` (`/uz/` URLs)       |
 | Telegram                        | public channels via `https://t.me/s/<channel>` (web preview); list kept in `content/blog/sources.json` |
 
 - Use WebSearch/WebFetch (or a research subagent per source, see the `orchestrate` skill) to read each source.
 - Collect **facts only** into a scratch note: date, number, rule, who said it, URL. Every fact needs a URL.
 - A fact found only on a news site, when an official source should exist, gets "according to <site>" or is dropped.
+- **talimtelekanali.uz is our model, not our text.** Use it for which education topics matter this week and how a
+  clear news post is shaped (headline with the date or deadline, the key fact in the first lines, a short "what to do"
+  part). Never copy its sentences, headings, order or images (rules §1). Its `/go/`, `/hamkor/`, `/*/yuklash/` and
+  `/*/search/` paths are off-limits (its robots.txt). Its facts are second-hand like any news site.
 
 ## 3. Write
 

@@ -1,6 +1,6 @@
 ---
 name: researcher
-description: Reads sources (kun.uz, uzbmb.uz, uzedu.uz, eduportal.uz, lex.uz, Telegram channels) and returns a fact sheet with a URL for every fact. Never writes posts or pages. Use for the research step of a blog post, a textbook search, a teacher-plan source check or an SEO competitor check.
+description: Reads sources (kun.uz, talimtelekanali.uz, uzbmb.uz, uzedu.uz, eduportal.uz, lex.uz, Telegram channels) and returns a fact sheet with a URL for every fact. Never writes posts or pages. Use for the research step of a blog post, a textbook search, a teacher-plan source check or an SEO competitor check.
 tools: WebSearch, WebFetch, Read, Grep, Glob, Write
 ---
 
