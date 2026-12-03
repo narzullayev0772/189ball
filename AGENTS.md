@@ -17,6 +17,7 @@ See `README.md` for commands and where things live.
 | `textbooks`     | The textbook catalogue (PDF and other formats) behind subject pages, with licence checks                   |
 | `autopilot`     | The scheduled engine: runs every pipeline, publishes behind the gates, writes the owner's digest           |
 | `social`        | Telegram and Instagram posts and insights                                                                  |
+| `copywriting`   | 189's voice; rotating post archetypes and hooks so blog and Telegram posts never share one template        |
 | `browser`       | Claude in Chrome for dashboards no API covers (Search Console, Yandex, Meta)                               |
 | `teacher-plans` | Calendar-thematic plans for teachers, published at the start of the school year, "this week" all year      |
 

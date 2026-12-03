@@ -1,9 +1,16 @@
 #!/usr/bin/env node
 // Gate for automated publishing: every changed post must pass the copy check against its own sources.
 //   node scripts/content/check-posts.mjs [baseRef=origin/main]
-// Also checks the rules a machine can check: uz + ru pair, title/description length, at least one source.
+// Also checks the rules a machine can check: uz + ru pair, title/description length, at least one source,
+// and for a new uz post its hand-written Telegram text (copywriting skill §3).
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
+
+import {
+  checkTelegramText,
+  readTelegramText,
+  telegramFile,
+} from "../social/telegram-text.mjs";
 
 const base = process.argv[2] ?? "origin/main";
 let changed = [];
@@ -54,6 +61,28 @@ for (const file of changed) {
     (_, l) => `/${l === "uz" ? "ru" : "uz"}/`,
   );
   if (!existsSync(twin)) fail(file, `missing its pair ${twin}`);
+
+  const isNew = (() => {
+    try {
+      execFileSync("git", ["cat-file", "-e", `${base}:${file}`], {
+        stdio: "ignore",
+      });
+      return false;
+    } catch {
+      return true;
+    }
+  })();
+  if (file.includes("/uz/") && isNew) {
+    const slug = file
+      .split("/")
+      .pop()
+      .replace(/\.mdx?$/, "");
+    const tg = readTelegramText(slug);
+    if (!tg) fail(file, `missing its Telegram text ${telegramFile(slug)}`);
+    else
+      for (const p of checkTelegramText(tg, `https://189ball.uz/blog/${slug}/`))
+        fail(telegramFile(slug), p);
+  }
 
   // Only the uz original is compared with sources; ru is a translation of our own text.
   if (file.includes("/uz/") && sources.length) {

@@ -7,6 +7,7 @@ import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 
 import { config, flag } from "./lib.mjs";
+import { checkTelegramText, readTelegramText } from "./telegram-text.mjs";
 
 const SITE = "https://189ball.uz";
 const [from, to] = process.argv.slice(2);
@@ -52,7 +53,17 @@ for (const file of added) {
     continue;
   }
   urls.push(url, `${SITE}/ru/blog/${slug}/`);
-  const text = `<b>${escape(field(fm, "title"))}</b>\n\n${escape(field(fm, "description"))}\n\n${url}`;
+  // The copywriting skill writes a Telegram text per post; the title + description template is only a fallback.
+  const custom = readTelegramText(slug);
+  const problems = custom
+    ? checkTelegramText(custom, url)
+    : ["no content/social/telegram file"];
+  if (custom && problems.length)
+    console.error(`announce: ${slug} Telegram text: ${problems.join("; ")}`);
+  const text =
+    custom && !problems.length
+      ? custom
+      : `<b>${escape(field(fm, "title"))}</b>\n\n${escape(field(fm, "description"))}\n\n${url}`;
   execFileSync(
     "node",
     [

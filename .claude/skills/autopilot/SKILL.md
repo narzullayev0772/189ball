@@ -28,13 +28,13 @@ secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/co
 
 ## 1. Daily run
 
-| Order | Pipeline                 | Steps                                                                                                                                    |
-| ----- | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| 1     | blog                     | `blog` skill: find today's education news → researcher → writer → reviewer. Run `node scripts/content/overlap.mjs` against every source. |
-| 2     | textbooks / teacherPlans | Only on the days in the schedule below; `textbooks` / `teacher-plans` skills; link checks.                                               |
-| 3     | seo                      | `pnpm seo`; errors become frontend-dev fixes in the same run.                                                                            |
-| 4     | publish                  | One branch `auto/<date>`, one pull request to `main`, then merge only after the gates pass in this session (§2)                          |
-| 5     | digest                   | Write `automation/digests/<date>.md` and end the session with its summary (the owner reads it in the app).                               |
+| Order | Pipeline                 | Steps                                                                                                                                                                         |
+| ----- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1     | blog                     | `blog` + `copywriting` skills: today's news → researcher → writer (rotated archetype, Telegram text) → reviewer. Run `node scripts/content/overlap.mjs` against every source. |
+| 2     | textbooks / teacherPlans | Only on the days in the schedule below; `textbooks` / `teacher-plans` skills; link checks.                                                                                    |
+| 3     | seo                      | `pnpm seo`; errors become frontend-dev fixes in the same run.                                                                                                                 |
+| 4     | publish                  | One branch `auto/<date>`, one pull request to `main`, then merge only after the gates pass in this session (§2)                                                               |
+| 5     | digest                   | Write `automation/digests/<date>.md` and end the session with its summary (the owner reads it in the app).                                                                    |
 
 Work is dispatched through `scripts/agents/dispatch.sh` (other agents first). In a cloud session no external agent is
 installed, so Claude does the work itself (exit 75) and says so in the digest.

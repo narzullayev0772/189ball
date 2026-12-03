@@ -36,6 +36,9 @@ Sources in order of trust (official first):
 
 ## 3. Write
 
+**First read the `copywriting` skill** (`.claude/skills/copywriting/SKILL.md`): pick an archetype and hook that differ
+from the last posts. The skeleton below is the file format, not the shape every post must take.
+
 File: `content/blog/<locale>/<slug>.mdx` for `uz` and `ru`. Same `slug` (Latin, kebab-case, from the uz title).
 
 ```mdx
@@ -68,11 +71,13 @@ $$
 
 Writing rules:
 
+- Structure, title hook and lead follow the chosen copywriting archetype; headings are never generic.
 - 300–900 words. Short paragraphs. Answer the question in the first paragraph.
 - Our own structure and wording (rules §1). Don't follow the source's paragraph order.
 - Math in LaTeX (`$…$` inline, `$$…$$` block). Write plain Markdown when no component is needed (`.md` is fine).
 - Link internally where it really helps: `/ball-hisoblash/`, subject pages, older posts.
 - ru: translate **our** uz text, adapting phrasing for Russian-speaking readers.
+- Telegram: write `content/social/telegram/<slug>.html` in the same PR (copywriting §3). The gate fails without it.
 - Printable version (rare, e.g. a formula sheet): also write `content/blog/<locale>/<slug>.tex` and build the PDF with
   `latexmk -pdf` if it's installed; otherwise tell the owner.
 
@@ -81,6 +86,7 @@ Writing rules:
 - [ ] No sentence copied (compare against each source; rules §1)
 - [ ] Every number/date has a source in `sources:`
 - [ ] uz and ru both exist, same slug, same facts
+- [ ] copywriting §5 self-check passes (archetype rotated, Telegram text written, AI tells cut)
 - [ ] Title ≤ 60, description 120–160 characters
 - [ ] `pnpm build` passes (once the blog route exists; until then validate the frontmatter by hand)
 

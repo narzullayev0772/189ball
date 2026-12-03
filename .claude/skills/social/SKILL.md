@@ -21,7 +21,11 @@ Read `docs/content/rules.md`: social posts follow the same rules as the site (ow
 
 ## Writing posts
 
-- Telegram: bold title, 1–3 sentences, the link. uz in the main channel; ru only if there is a ru channel.
+Every word follows the `copywriting` skill (voice, archetypes, rotation, AI-tell pass).
+
+- Telegram: the text for a blog post lives in `content/social/telegram/<slug>.html`, written with the post and sent by
+  `announce.mjs`. A Telegram-only post (no blog page) uses the same rules and goes through `telegram.mjs --text`.
+  uz in the main channel; ru only if there is a ru channel.
 - Instagram: needs an image. Use the page's Open Graph card (1200×630) or a 1080×1080 card made the same way
   (`lib/og-image.tsx`). Caption: hook line, 3–5 short lines, "Havola profilda" (links in captions aren't clickable),
   5–10 relevant hashtags (#dtm #abituriyent #189ball).
