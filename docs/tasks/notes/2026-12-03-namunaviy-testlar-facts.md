@@ -4,7 +4,7 @@ Opened in this session (HTTP 200, read in full): gov.uz/oz/uzbmb/news/view/25427
 The PDF files themselves (api-portal.gov.uz) are blocked by this session's proxy (403): nothing about their contents
 (number of questions, time, format) is known. Do not state any of it.
 
-## Official (BMBA = Bilim va malakalarni baholash agentligi, under the Ministry of Higher Education, Science and Innovation)
+## Official (BMBA = Bilim va malakalarni baholash agentligi, under the Ministry of Education and Science ("Ta’lim va ilm fan vazirligi", per its gov.uz page))
 
 1. 2026-11-30 13:50: BMBA announced sample test tasks ("namunaviy test topshiriqlari") for the national test system
    ("milliy test tizimi"). — official — https://gov.uz/oz/uzbmb/news/view/254277
