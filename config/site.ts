@@ -8,7 +8,9 @@ export const siteConfig = {
   googlePlayUrl: "",
   telegramUrl: "https://t.me/offical189bot",
   // Direct APK download for /install/. Empty → the APK button renders disabled ("coming soon").
-  apkUrl: "",
+  // GitHub "latest release" link: publish a newer release with the same asset name and this URL follows it.
+  apkUrl:
+    "https://github.com/narzullayev0772/189ball/releases/latest/download/ball189-arm64-v8a.apk",
   // Google Group the Play closed-testing track is shared with (anyone can join) and the Play opt-in page.
   // Used by /install/ only while googlePlayUrl is empty (before the public release).
   betaGroupUrl: "https://groups.google.com/g/ball189-beta",
