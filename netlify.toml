@@ -60,3 +60,13 @@
   for = "/ru/blog/opengraph-image-*"
   [headers.values]
     Content-Type = "image/png"
+
+[[headers]]
+  for = "/install/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/install/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"

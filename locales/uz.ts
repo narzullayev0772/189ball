@@ -328,4 +328,143 @@ export const uz = {
     ],
     myRow: { rank: "12", correct: "78 ta to‘g‘ri", points: "163.8 ball" },
   },
+  install: {
+    meta: {
+      title: "189 ilovasini o‘rnatish",
+      description:
+        "189 Android ilovasini qanday o‘rnatish mumkin: Google Play orqali beta-tester bo‘lish yoki APK faylni yuklab olish. Qadamma-qadam yo‘riqnoma.",
+    },
+    heroLink: "O‘rnatish yo‘riqnomasi →",
+    title: "189 ilovasini o‘rnatish",
+    intro:
+      "Ilova hozircha Google Play’da hammaga ochiq emas. Uni ikki yo‘l bilan o‘rnatishingiz mumkin — o‘zingizga qulayini tanlang.",
+    recommended: "Tavsiya etiladi",
+    routes: {
+      beta: {
+        title: "Google Play orqali (beta)",
+        description:
+          "Beta-tester bo‘lasiz: ilova Google Play’dan o‘rnatiladi va o‘zi yangilanadi.",
+      },
+      release: {
+        title: "Google Play orqali",
+        description:
+          "Ilova Google Play’da. O‘rnating — yangilanishlar o‘zi keladi.",
+      },
+      apk: {
+        title: "APK fayl orqali",
+        description:
+          "Faylni saytdan yuklab olib, to‘g‘ridan-to‘g‘ri o‘rnatasiz. Faqat Android.",
+      },
+      cta: "Yo‘riqnomaga o‘tish ↓",
+    },
+    beta: {
+      title: "Google Play orqali beta-tester bo‘lish",
+      lead: "To‘rt qadam, taxminan 5 daqiqa. Hamma joyda bir xil Gmail’dan foydalaning — Google Play’ga kirgan Gmail’ingizdan.",
+      steps: [
+        {
+          title: "Telegram botga yozing",
+          description:
+            "@offical189bot’ni oching, /start bosing, telefon raqamingizni yuboring va Google Play’da ishlatadigan Gmail’ingizni yozing.",
+          action: "Botni ochish",
+        },
+        {
+          title: "Google guruhga qo‘shiling",
+          description:
+            "Xuddi shu Gmail bilan «189 Beta testerlar» guruhiga qo‘shiling. Bu guruh orqali Google Play sizga ilovani ko‘rsatadi.",
+          action: "Guruhga qo‘shilish",
+        },
+        {
+          title: "Tester bo‘ling",
+          description:
+            "Test sahifasini oching va «Testerga aylanish» (Become a tester) tugmasini bosing.",
+          action: "Test sahifasini ochish",
+        },
+        {
+          title: "Google Play’dan o‘rnating",
+          description:
+            "O‘sha sahifadagi «Google Play’da yuklab olish» havolasini bosing va ilovani o‘rnating. Beta ilova Play qidiruvida chiqmasligi mumkin — havola orqali kiring.",
+          action: "",
+        },
+      ],
+      problems: {
+        title: "Ko‘p uchraydigan muammolar",
+        items: [
+          "«Ilova mavjud emas» chiqsa — Google Play boshqa akkauntda ochilgan. Play Store’da profil rasmini bosib, guruhga qo‘shilgan Gmail’ga o‘ting.",
+          "Guruhga qo‘shilgandan keyin havola bir necha daqiqadan bir necha soatgacha ishlamasligi mumkin. Biroz kutib, qayta urinib ko‘ring.",
+          "Test sahifasida «Dasturdan chiqish» (Leave the program) tugmasini bosmang — bossangiz, tester bo‘lishdan chiqasiz.",
+        ],
+      },
+    },
+    apk: {
+      title: "APK fayl orqali o‘rnatish",
+      lead: "Google Play’siz o‘rnatish yo‘li. Faqat Android telefonlar uchun.",
+      button: "APK yuklab olish",
+      steps: [
+        {
+          title: "Faylni yuklab oling",
+          description:
+            "«APK yuklab olish» tugmasini bosing. Fayl brauzerning yuklab olishlar ro‘yxatiga tushadi.",
+        },
+        {
+          title: "Ruxsat bering",
+          description:
+            "Faylni ochganingizda Android «Noma’lum ilovalarni o‘rnatish»ga ruxsat so‘rasa, brauzeringiz uchun ruxsatni yoqing.",
+        },
+        {
+          title: "O‘rnating va oching",
+          description:
+            "«O‘rnatish» tugmasini bosing, tugagach ilovani oching va telefon raqamingiz bilan kiring.",
+        },
+      ],
+      notes: [
+        "Android yoki Play Protect ogohlantirish chiqarishi mumkin, chunki fayl Google Play’dan emas. APK fayllar uchun bu odatiy holat.",
+        "APK o‘zi yangilanmaydi. Yangi versiya uchun shu sahifaga qaytib, faylni qayta yuklab oling.",
+        "Ilova Google Play’da chiqqach, Play versiyasiga o‘tish uchun APK ilovani o‘chirib, qayta o‘rnatish kerak bo‘lishi mumkin.",
+      ],
+      iphone: "iPhone’dasizmi? App Store versiyasi tez orada chiqadi.",
+    },
+    help: {
+      text: "Savollaringiz bormi? Telegram botimizga yozing.",
+      action: "Telegram botga yozish",
+    },
+    phone: {
+      chat: {
+        bot: "189 bot",
+        start: "/start",
+        askPhone: "Telefon raqamingizni yuboring",
+        contact: "📱 Kontakt",
+        askGmail: "Google Play’dagi Gmail’ingizni yozing",
+        gmail: "ism@gmail.com",
+      },
+      group: {
+        title: "189 Beta testerlar",
+        address: "ball189-beta@googlegroups.com",
+        join: "Guruhga qo‘shilish",
+        members: "Hamma qo‘shila oladi",
+      },
+      optIn: {
+        heading: "Testerga aylaning",
+        text: "Ilovaning sinov versiyalarini hammadan oldin oling.",
+        button: "Testerga aylanish",
+      },
+      play: {
+        app: "189 — DTM Tests & Contests",
+        badge: "Beta",
+        install: "O‘rnatish",
+      },
+      download: {
+        title: "Yuklab olishlar",
+        done: "Yuklab olindi",
+      },
+      unknown: {
+        title: "Noma’lum ilovalar",
+        label: "Shu manbadan ruxsat berish",
+      },
+      installer: {
+        question: "Ushbu ilovani o‘rnatmoqchimisiz?",
+        cancel: "Bekor qilish",
+        install: "O‘rnatish",
+      },
+    },
+  },
 };

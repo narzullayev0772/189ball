@@ -1,5 +1,5 @@
 import { siteConfig } from "@/config/site";
-import type { Dictionary } from "@/locales";
+import { type Dictionary, type Locale, localeHref } from "@/locales";
 
 import { HomeScreen } from "../phone/home-screen";
 import { PhoneFrame } from "../phone/phone-frame";
@@ -9,7 +9,7 @@ import { Section } from "../ui/section";
 
 const STORES_LIVE = Boolean(siteConfig.appStoreUrl || siteConfig.googlePlayUrl);
 
-export default function Hero({ t }: { t: Dictionary }) {
+export default function Hero({ t, locale }: { t: Dictionary; locale: Locale }) {
   return (
     <Section className="overflow-hidden pt-20 sm:pt-28 md:pt-32">
       <div className="max-w-container mx-auto grid items-center gap-14 lg:grid-cols-[1.1fr_1fr] lg:gap-8">
@@ -26,7 +26,13 @@ export default function Hero({ t }: { t: Dictionary }) {
           <StoreButtons t={t.store} className="mt-2" />
           {!STORES_LIVE && (
             <p className="text-muted-foreground max-w-[30rem] text-sm">
-              {t.hero.comingSoon}
+              {t.hero.comingSoon}{" "}
+              <a
+                href={localeHref(locale, siteConfig.pages.install)}
+                className="text-brand font-semibold whitespace-nowrap hover:underline"
+              >
+                {t.install.heroLink}
+              </a>
             </p>
           )}
         </div>

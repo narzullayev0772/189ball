@@ -7,12 +7,19 @@ export const siteConfig = {
   appStoreUrl: "",
   googlePlayUrl: "",
   telegramUrl: "https://t.me/offical189bot",
+  // Direct APK download for /install/. Empty → the APK button renders disabled ("coming soon").
+  apkUrl: "",
+  // Google Group the Play closed-testing track is shared with (anyone can join) and the Play opt-in page.
+  // Used by /install/ only while googlePlayUrl is empty (before the public release).
+  betaGroupUrl: "https://groups.google.com/g/ball189-beta",
+  betaOptInUrl: "https://play.google.com/apps/testing/uz.ball189.ball189",
   // Public contact, also the Google Play listing's contact email.
   contactEmail: "alishernarzullayev7777@gmail.com",
   // Site pages besides home and legal (uz path; ru gets the /ru prefix).
   pages: {
     calculator: "/ball-hisoblash/",
     blog: "/blog/",
+    install: "/install/",
   },
   // A path starting with "/" is a page of this site and gets the locale prefix (/ru/...).
   legal: {

@@ -19,7 +19,7 @@ export function LandingPage({ locale }: { locale: Locale }) {
       <JsonLd locale={locale} />
       <LayoutLines />
       <Navbar t={t.nav} locale={locale} />
-      <Hero t={t} />
+      <Hero t={t} locale={locale} />
       <Formula t={t.formula} linkText={t.calculator.link} locale={locale} />
       <Features t={t.features} />
       <Contests t={t} />

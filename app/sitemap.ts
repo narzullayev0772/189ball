@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...entries("/", 1, "monthly"),
     ...entries(siteConfig.pages.calculator, 0.8, "yearly"),
     ...entries(siteConfig.pages.blog, 0.7, "daily"),
+    ...entries(siteConfig.pages.install, 0.6, "monthly"),
     ...pairedSlugs("uz")
       .map((slug) => {
         const updated = [getPost("uz", slug), getPost("ru", slug)]
