@@ -20,7 +20,7 @@ function AppIcon({ className }: { className?: string }) {
   return (
     <span
       className={cn(
-        "bg-phone-primary flex shrink-0 items-center justify-center rounded-xl font-bold text-white",
+        "bg-phone-primary text-phone-bg flex shrink-0 items-center justify-center rounded-xl font-bold",
         className,
       )}
     >
@@ -31,7 +31,7 @@ function AppIcon({ className }: { className?: string }) {
 
 function PrimaryButton({ children }: { children: ReactNode }) {
   return (
-    <span className="bg-phone-primary block rounded-full py-2 text-center font-semibold text-white">
+    <span className="bg-phone-primary text-phone-bg block rounded-full py-2 text-center font-semibold">
       {children}
     </span>
   );
@@ -43,7 +43,7 @@ function Bubble({ me, children }: { me?: boolean; children: ReactNode }) {
       className={cn(
         "max-w-[85%] rounded-2xl px-2 py-1 text-[10px]",
         me
-          ? "bg-phone-primary self-end rounded-br-sm text-white"
+          ? "bg-phone-primary text-phone-bg self-end rounded-br-sm"
           : "bg-phone-card self-start rounded-bl-sm",
       )}
     >
@@ -117,7 +117,7 @@ export function PlayInstall({ t }: { t: PhoneText["play"] }) {
             </span>
           </div>
         </div>
-        <span className="bg-phone-success block rounded-full py-2 text-center font-semibold text-white">
+        <span className="bg-phone-success text-phone-bg block rounded-full py-2 text-center font-semibold">
           {t.install}
         </span>
       </div>

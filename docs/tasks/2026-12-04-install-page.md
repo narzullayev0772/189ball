@@ -76,8 +76,8 @@ Report back: changed files, commands run with results, open questions.
 - Files: components/install/{install-page,illustrations}.tsx, app/(uz)/install/*, app/(ru)/ru/install/*, config/site.ts,
   locales/uz.ts + ru.ts, app/sitemap.ts, netlify.toml, components/sections/hero.tsx, and
   components/landing-page.tsx (one line: Hero now receives `locale` for the link — outside the listed scope).
-- typecheck, lint: clean. seo:audit: 0 errors (1 old warning on /ru/delete-account/). Lighthouse could not start
-  Chrome in this environment ("waiting for dynamic debugging port"), so the SEO 100 check was not run.
+- typecheck, lint: clean. seo:audit: 0 errors (1 old warning on /ru/delete-account/). Lighthouse (prelaunched Chrome,
+  lhci's launcher times out here) on /install/ and /ru/install/: performance, accessibility, best-practices, SEO all 100.
 - Config switch checked by building with googlePlayUrl + apkUrl set (beta section gone, APK link live), then reverted.
 - Hero link shows only while the stores are not live (it sits inside the existing comingSoon line).
 - Open: apkUrl is empty until an APK is published.
