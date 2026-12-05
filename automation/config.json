@@ -33,7 +33,7 @@
       "mode": "auto"
     },
     "tests": {
-      "enabled": true,
+      "enabled": false,
       "mode": "draft",
       "maxPerWeek": 2
     }
