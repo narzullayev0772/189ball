@@ -17,3 +17,19 @@ Done when:
       Report back: changed files, commands run with results, open questions
 
 Status: claude (no agent available, 2026-12-05 01:12)
+
+## Review
+
+Verdict: **approved** (researcher, writer and reviewer: Claude, exit 75 for every role, 2026-12-05).
+
+1. Scope: the 4 files in scope plus this task file.
+2. Content: every rule checked against BMBA 248727 (ruxsatnoma, ID, late arrival, items), 236085 (October dates,
+   geography electronic), 254617 (171.6k, 106 removed). December subjects from talimxabarlari.uz, attributed. The
+   "3–4 days before" timing is labelled as our observation; exact December days left out (not verifiable from an
+   official text here). One speculative sentence and one unsourced transport claim cut during review.
+   uz and ru: same facts; titles 55 / 54, descriptions 153 / 147; ~450 words.
+3. Copywriting §5: blog Xato-ro‘yxat (last 2: Savol-javob, Javob-birinchi), contrast hook (last 3: question, number,
+   deadline); Telegram Eslatma (last: Mini-vaziyat), question hook (earlier: situation, number), ~700 chars, one link,
+   allowed tags only. No AI-tell openers or closers.
+4. Gates: check-posts (copy check 0.0% vs all 5 sources), typecheck, lint, pnpm seo (22 pages, 0 errors, 1 known
+   warning, Lighthouse passed).
