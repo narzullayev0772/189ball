@@ -17,3 +17,19 @@ Done when:
       Report back: changed files, commands run with results, open questions
 
 Status: claude (no agent available, exit 75 for researcher, writer, reviewer, 2026-12-06)
+
+## Review
+
+Verdict: **approved** (researcher, writer and reviewer: Claude, exit 75 for every role, 2026-12-06).
+
+1. Scope: the 4 files in scope plus this task file.
+2. Content: every fact is in Daryo (2026-12-03) and Ta’lim xabarlari 84678, and the ministry figures (1,400 / 18,498)
+   are in Ta’lim telekanali citing the ministry; president.uz is unreachable from the cloud, so each fact names
+   its outlet. Cut in review: an unsourced "regions close when seats run out" claim, a guess about what the school
+   would ask for, contest-preparation advice that implied criteria, "ish haqining ustiga" (the base isn't announced).
+   uz and ru: same facts; titles 58 / 55, descriptions 157 / 156; ~450 words.
+3. Copywriting §5: blog Vaziyat (last 2: Xato-ro‘yxat, Savol-javob), situation hook (last 3: contrast, question,
+   number); Telegram Ro‘yxat (last 3: Eslatma, Mini-vaziyat, Raqam), contrast hook (last 3: question, situation,
+   number), 668 chars, one link, allowed tags only. No AI-tell openers or closers.
+4. Gates: check-posts (copy check 0.0% vs all 5 sources, after one 9-word fact sentence was reworded), typecheck,
+   lint, pnpm seo (24 pages, 0 errors, 0 warnings, Lighthouse passed).
