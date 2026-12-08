@@ -15,4 +15,21 @@ Done when:
 - [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm build passes
       Report back: changed files, commands run with results, open questions
 
-Status: claude (no agent available, 2026-12-08 01:12)
+Status: claude (no agent available, 2026-12-08)
+
+## Review
+
+Verdict: **approved** (researcher, writer and reviewer: Claude, exit 75 for every role, 2026-12-08).
+
+1. Scope: the 4 files in scope plus this task file (and the daily log/digest).
+2. Content: exam dates, 45.1k participants, 11 removed, 21 working days, six levels, 3-year validity and resolution 411
+   are from BMBA (t.me/BaholashUz/12434, gov.uz/uzbmb 255311). Thresholds, 15% ustama for B+ and up, QR certificate,
+   3-day appeal are from Kun.uz citing resolution 411 and attributed as such. The 31 Dec / 6 Jan date is labelled as our
+   own calculation (8 Dec and 1 Jan counted as holidays), not a BMBA date. Cut in review: "oylikda sezilarli" (judgment)
+   → "15 foizlik farq"; Telegram "oralig‘i" → "eng kechi" (21 working days is a maximum).
+   uz and ru: same facts; titles 58 / 54, ~480 / ~500 words.
+3. Copywriting §5: blog Javob-birinchi (last 2: Vaziyat, Taqqoslash), question hook (last 3: number, situation,
+   contrast); Telegram Raqam (last 2: Ro‘yxat, Mini-vaziyat), number hook (last 3: situation, contrast, quote),
+   602 chars, one link, allowed tags only.
+4. Gates: check-posts (copy check 0.0%, longest run 0 words, vs all 5 sources), typecheck, lint, pnpm seo
+   (28 pages, 0 errors, 0 warnings, Lighthouse passed).
