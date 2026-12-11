@@ -11,5 +11,6 @@ researcher (note it in the task file) instead of searching or guessing yourself.
 Output: `content/blog/uz/<slug>.mdx` and `content/blog/ru/<slug>.mdx` (or the `locales/` keys the task names).
 
 - uz first, then ru translated from _our_ uz text.
-- Title ≤ 60 characters, description 120–160 characters, question-style `##` headings, a "Manbalar / Источники" list.
+- Read `.claude/skills/copywriting/SKILL.md` first, §1a above all: readable connected prose, natural written Uzbek, few clear headings.
+- Title ≤ 60 characters, description 120–160 characters, a "Manbalar / Источники" list.
 - Hand-off: `Status: review (writer done …)`. Next is the **reviewer**.
