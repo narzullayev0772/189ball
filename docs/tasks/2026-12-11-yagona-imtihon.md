@@ -15,4 +15,23 @@ Done when:
 - [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm build passes
       Report back: changed files, commands run with results, open questions
 
-Status: claude (no agent available, 2026-12-11)
+Status: done (approved, 2026-12-11)
+
+## Review
+
+Verdict: **approved** (researcher, writer and reviewer: Claude, exit 75 for every role, 2026-12-11).
+
+1. Scope: the 4 files in scope plus this task file.
+2. Content: the proposal (grade 9 basic / grade 11 unified state exam, what each counts for, grade 4 and 7 diagnostics,
+   ~1 million graduates, 2.4 million coverage, pilot end of 2027/2028 in Navoiy and Toshkent viloyati) is from BMBA's
+   own post restating president.uz (t.me/BaholashUz/12467, 2026-12-10); president.uz is blocked from this session.
+   Pilot results not counting for admission, nationwide end of 2028/2029 and grade-9 mark in the certificate are from
+   Kun.uz's report of the ministry's November survey, labelled "Kun.uz xabari". September 2025 → 2026/2027 is from
+   Gazeta.uz. The per-grade list is our inference, labelled "bizning hisobimiz". Not claimed: subjects, scoring, DTM
+   or milliy sertifikat being abolished, a decree number. Kun.uz said "Toshkent shahri"; the post uses the official
+   10 Dec wording "Toshkent viloyati". uz and ru: same facts; titles 50 / 52, descriptions in range (check-posts ok).
+3. Copywriting §5: blog Vaziyat (last 2: Taqvim, Savol-javob), situation hook (last 3: deadline, contrast, question).
+   Telegram Savol (last 2: Eslatma, Muddat), question hook (last 3: direct instruction, deadline, number), 661 chars,
+   one link, allowed tags only. Angle only we give: which current grade meets which year.
+4. Gates: overlap (BMBA 0.0%, Gazeta.uz 0.0%, Kun.uz 0.2% / 8 words, Daryo 0.0%), check-posts (2 ok), typecheck,
+   lint, pnpm seo (36 pages, 0 errors, 0 warnings, Lighthouse passed).
