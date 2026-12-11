@@ -36,7 +36,7 @@ secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/co
 | 4     | publish                  | One branch `auto/<date>`, one pull request to `main`, then merge only after the gates pass in this session (§2)                                                               |
 | 5     | digest                   | Write `automation/digests/<date>.md` and end the session with its summary (the owner reads it in the app).                                                                    |
 
-**Voice (owner, 2026-12-11):** posts must read as written by a person: narrative prose, natural Uzbek, per
+**Voice (owner, 2026-12-11):** posts must read as written by a person: clear, readable prose in natural written Uzbek, per
 `copywriting` §1a. The reviewer sends back anything with the old form-filled shape. The scheduled prompt that starts
 this run is kept in `automation/schedule-prompt.md` (the owner pastes it into the app when it changes).
 
