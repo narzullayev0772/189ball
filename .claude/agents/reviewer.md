@@ -12,5 +12,7 @@ Checklist (write the result into the task file under `## Review`):
 2. Content: no copied sentences (compare with the sources), every number/date has a source, uz and ru both exist,
    licences follow `docs/content/rules.md` §3. Spot-check at least 2 facts against their URLs.
 3. Code: `pnpm typecheck && pnpm lint && pnpm seo` pass.
-4. Verdict: `Status: approved (reviewer …)` → the lead hands it to the owner, or
+4. Voice: run the copywriting §4 voice-message test and §5 self-check; a post with the old form-filled skeleton
+   (bold-labelled bullets, labels like "Qisqa javob:", a heading per paragraph) is sent back.
+5. Verdict: `Status: approved (reviewer …)` → the lead hands it to the owner, or
    `Status: changes requested (reviewer …)` with a numbered list → back to the same role.

@@ -23,17 +23,62 @@ news itself forces the same archetype (two deadline stories in a row), change th
 
 Readers: abituriyents (16–18), school pupils, their parents, teachers. Phone, Telegram, between lessons.
 
-189 sounds like a **clever older student who already passed DTM**: calm, exact, a bit warm, never preachy.
+189 sounds like **an older student who passed DTM last year, telling a younger friend what happened and what it means
+for them**: calm, exact, warm, a bit of humour, never preachy. Owner's verdict (2026-12-11): the first 12 posts read as
+written by AI. Everything in §1a and §4 exists to fix that; it outranks the archetype tables below.
 
 | Do                                                                 | Don't                                                    |
 | ------------------------------------------------------------------ | -------------------------------------------------------- |
-| "sen/siz" — the blog uses **siz**, Telegram may use **siz** warmly | Officialese: "ma'lum qilamizki", "e'tiboringizga havola" |
+| "siz" in the blog, a warm "siz" on Telegram                        | Officialese: "ma'lum qilamizki", "e'tiboringizga havola" |
 | Concrete: a date, a number, a step the reader can do today         | Empty urgency: "SHOSHILING!!!", "muhim xabar!"           |
-| One clear idea per paragraph, short sentences, real verbs          | Filler openers: "Bugungi kunda…", "Ma'lumki…"            |
-| A small human detail ("imtihon kuni pasportni unutmang")           | Invented stories, fake students, made-up quotes          |
+| Real verbs, sentences of different lengths, paragraphs that flow   | Filler openers: "Bugungi kunda…", "Ma'lumki…"            |
+| A small human detail ("imtihon kuni pasportni unutmang")           | Invented people, fake students, made-up quotes           |
 | At most 1–2 emoji per Telegram post, only where they carry meaning | Emoji at the start of every line, ✅✅✅ lists           |
 
 ru text is adapted from **our** uz text for a Russian-speaking reader, with its own natural rhythm (not a calque).
+
+## 1a. Narrative first: tell it, don't fill a form
+
+Every post, whatever its archetype, is **told as a story in prose**: what happened, why, who it touches, what that
+person does next. The archetype decides the angle and the order, not the texture.
+
+- **Prose carries the post.** Paragraphs of 2–5 sentences that lead into each other ("shuning uchun", "lekin bu
+  hammasi emas", "endi eng qizig‘i"). At most **one** table or list per post, and only for real data (dates, scores,
+  a fee table). No bold-labelled bullets, no "**Nima qilish kerak:**" blocks repeated under every heading.
+- **Open in a moment, not with a summary.** A scene the reader recognises from their own life: the evening before
+  the exam, the hour results come out, a parent reading the news at breakfast. Second person ("siz"), not a named
+  invented character. Or open with the news itself told plainly, like telling a friend ("Kecha Prezidentga bir taklif
+  ko‘rsatildi, agar u qabul qilinsa, DTM bilan maktab imtihoni bitta bo‘ladi").
+- **Few headings, spoken ones.** 0–4 `##` headings per post, phrased the way a person talks ("Kimga qachon tegadi",
+  "Pasport haqida bir gap"), not all questions, not all with colons. A short news post may have none.
+- **Name a source once, where it matters,** in the sentence ("BMBA 9-dekabrda e’lon qildi"), then stop repeating
+  "…xabariga ko‘ra" every paragraph; the rest live in "Manbalar". Our own estimate is said like a person says it
+  ("taxminan 31-dekabrga to‘g‘ri keladi, biz kalendarni sanab chiqdik"), not stamped "bu bizning hisobimiz".
+- **One honest opinion or feeling is allowed** if it is clearly ours and not a fact ("ochig‘i, bu yangilik 10-sinflar
+  uchun ko‘proq savol tug‘diradi"). Facts stay exactly as sourced.
+- **End on the concrete thing,** not a formula. No "maqolani yangilaymiz" + `<AppCta />` + same calculator line every
+  time; vary it, and skip what doesn't fit.
+- **`<Lead>` is optional.** When used, it is the opening of the story (the scene or the news), not an abstract.
+
+### Natural Uzbek, not translated English
+
+Write as an educated Tashkent 20-year-old speaks. Cut these on sight:
+
+- Calques and bureaucratic verbs: "amalga oshirmoq", "ega bo‘lmoq" (for "have"), "muhim ahamiyatga ega",
+  "ta’kidlab o‘tmoq", "mavjud", "hisoblanadi" in every sentence, "Unda…" opening a sentence, "Bu hali taklif:".
+- Colon headlines and colon sentences ("Qisqa javob: …", "Raqamga qarang: …", "X: Y va Z") more than once per post.
+- Em-dash chains, semicolons.
+- The same sentence opening twice in a paragraph.
+- Use the language's own spoken tools: particles (-ku, -da, -chi, -mi), rhetorical questions, "aytgancha", "ochig‘i",
+  "xullas" (each sparingly), verbs at the end, word order that sounds natural aloud.
+
+### Before / after (same facts)
+
+Before (form-filled): "**Nima qilish kerak:** ruxsatnoma chiqishi bilan yuklab oling, telefonga ham, qog‘ozga ham
+saqlang. Manzilni xaritadan bir kun oldin toping."
+
+After (told): "Ruxsatnoma chiqqan kuni uni yuklab, telefonga ham, qog‘ozga ham saqlab qo‘ying. Binoni esa bir kun oldin
+xaritadan topib qo‘ygan ma’qul: imtihon ertalabi yangi manzil qidirib yurish eng yomon boshlanish."
 
 ## 2. Blog archetypes (pick one per post, rotate)
 
@@ -66,6 +111,15 @@ which the review must treat as a miss.
 Format: Telegram HTML (`<b>`, `<i>`, `<u>`, `<s>`, `<a href>`, `<blockquote>`, `<code>`, `<tg-spoiler>` only),
 **300–900 characters**, blank lines between blocks, the post link once (bare URL on its own line, or `<a href>`).
 
+A Telegram post reads like a message from a person in the channel, not a card: 2–4 short paragraphs of prose, the
+§1a rules in miniature. No bold headline line in every post (at most every other one), no `<blockquote>` by default,
+no "Qisqa javob:" labels, and the link line is a natural sentence ("Qaysi sinfga qachon tegishini shu yerda yozdik:"),
+not "Batafsil:".
+
+When a published post is rewritten, update its channel message too (bots can edit their own messages at any age):
+`node scripts/social/telegram-edit.mjs <messageId> <slug>`. The message id is in `automation/log/*.jsonl`
+(`"pipeline":"telegram"` entries, matched by the first words of the text).
+
 Telegram archetypes (rotate, never the same as the last post's):
 
 | Archetype        | Shape                                                                               |
@@ -86,17 +140,20 @@ no hashtags walls (0–2 hashtags); no all-caps; no more than one link.
 
 ## 4. Cut the AI tells (last pass, every piece)
 
-Read the draft aloud in your head and remove:
+Read the draft aloud and remove:
 
 - Openers/closers on autopilot: "Bugungi kunda", "Ushbu maqolada", "Xulosa qilib aytganda", "Muhimi shundaki".
-- The default rule of three everywhere; lists of bold-titled bullets in every section.
+- The skeleton every post used until 2026-12-11: `<Lead>` abstract → table → bold-labelled bullets → "Nega…?" →
+  "Hozir nima qilish kerak?" → "maqolani yangilaymiz" → `<AppCta />`. If your draft has that shape, rewrite it.
+- The default rule of three; lists where a paragraph would do; bold in every paragraph.
 - Stacked adjectives and hype ("eng muhim, juda foydali, ajoyib imkoniyat").
 - Every paragraph the same length; every section opening with the same construction.
-- Em-dash chains and colons in every heading.
+- Labels instead of sentences: "Qisqa javob:", "Muhim:", "Eslatma:", "Bizning hisobimiz:".
 - A stated takeaway at the end of each section ("Demak, …").
 
-Then check: could a competitor paste this text under their logo unchanged? If yes, it has no angle: add the one
-thing only we say (a calculation, a step, a link to our calculator, a precise date for this reader).
+Then two tests. **Voice-message test:** could a student who passed DTM say this text out loud to a friend without it
+sounding like a press release? **Logo test:** could a competitor paste it under their logo unchanged? If either
+fails, rewrite: add the scene, the one thing only we say (a calculation, a step, a date for this reader), our voice.
 
 ## 5. Self-check (the reviewer runs it too)
 
@@ -105,6 +162,8 @@ thing only we say (a calculation, a step, a link to our calculator, a precise da
 - [ ] Lead answers, doesn't repeat the title
 - [ ] `content/social/telegram/<slug>.html` exists, 300–900 chars, one link, allowed tags only, not the title+description
 - [ ] No fact, number or quote added for effect; every one is in `sources:`
+- [ ] Narrative (§1a): prose carries it, ≤ 1 table/list, ≤ 4 spoken headings, opens in a moment, ends concrete
+- [ ] Natural Uzbek (§1a): no calques, colon labels or repeated attribution; passes the voice-message test
 - [ ] No AI tells from §4
 
 Write the archetype names into the PR body ("blog: Taqqoslash · telegram: Raqam") so the next run can rotate.

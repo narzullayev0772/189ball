@@ -54,9 +54,11 @@ sources:
   - { name: "Kun.uz", url: "https://…" }
 ---
 
-<Lead>One-paragraph answer to the headline question.</Lead>
+<Lead>Optional: the opening of the story (a moment or the news told plainly), not an abstract.</Lead>
 
-## …(2–5 short sections, question-style headings people actually search)
+Prose paragraphs that tell what happened and what it means for this reader (copywriting §1a).
+
+## …(0–4 spoken headings, only where the story turns)
 
 $$
 \text{Ball} = 1{,}1 \cdot m + 3{,}1 \cdot a + 2{,}1 \cdot b
@@ -71,8 +73,9 @@ $$
 
 Writing rules:
 
-- Structure, title hook and lead follow the chosen copywriting archetype; headings are never generic.
-- 300–900 words. Short paragraphs. Answer the question in the first paragraph.
+- **Narrative prose first (copywriting §1a, owner 2026-12-11: posts read as AI-written).** The archetype sets the angle
+  and order; the text is told like a person explaining, with at most one table or list and 0–4 spoken headings.
+- 300–900 words. The reader knows the answer by the end of the first or second paragraph, told, not stamped.
 - Our own structure and wording (rules §1). Don't follow the source's paragraph order.
 - Math in LaTeX (`$…$` inline, `$$…$$` block). Write plain Markdown when no component is needed (`.md` is fine).
 - Link internally where it really helps: `/ball-hisoblash/`, subject pages, older posts.
