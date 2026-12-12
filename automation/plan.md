@@ -11,7 +11,7 @@ Week of 2026-12-07 (from news and search demand, weekly run 2026-12-06):
 5. Milliy sertifikat ball → DTM ball: sertifikat qanday hisobga olinadi (links to /ball-hisoblash/)
 6. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi (calculator traffic, ru: калькулятор баллов ДТМ)
 7. Informatika ustama: buyruq chiqqanda post yangilanadi (update, not a new post)
-8. Qishki ta’til 2026–2027 sanalari (when uzedu.uz announces)
+8. ~~Qishki ta’til 2026–2027 sanalari~~ (done 2026-12-12, PR #33)
 
 SEO page proposals for the owner (not built without approval): per-subject milliy sertifikat pages (like
 infoedu.uz/milliy-sertifikat/<fan>); "ballim bilan qayerga kiraman" lookup (like mentalaba.uz/ru/calculator).
