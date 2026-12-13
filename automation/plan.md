@@ -12,6 +12,7 @@ Week of 2026-12-07 (from news and search demand, weekly run 2026-12-06):
 6. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi (calculator traffic, ru: калькулятор баллов ДТМ)
 7. Informatika ustama: buyruq chiqqanda post yangilanadi (update, not a new post)
 8. ~~Qishki ta’til 2026–2027 sanalari~~ (done 2026-12-12, PR #33)
+9. ~~OTM milliy reytingi 2026~~ (done 2026-12-13, PR #36)
 
 SEO page proposals for the owner (not built without approval): per-subject milliy sertifikat pages (like
 infoedu.uz/milliy-sertifikat/<fan>); "ballim bilan qayerga kiraman" lookup (like mentalaba.uz/ru/calculator).
