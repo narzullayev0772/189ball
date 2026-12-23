@@ -14,6 +14,7 @@
 - [news] The date table. BMBA published it only as an image, which this session can't open (cdn4.telesco.pe blocked), so
   the dates come from Ta’lim telekanali's transcription; fee 594 000 so‘m also from there.
   https://talimtelekanali.uz/uz/milliy-sertifikat-imtihonlari-2027-fanlar-sanalar-va-royxatdan-otish-muddatlari-17-12-2026/
+  Second transcription, same dates and fee: https://talimxabarlari.uz/85456/ and /85453/ (languages).
   Cross-check: its January language row matches the official text of 12557.
 
 ## Winter break
