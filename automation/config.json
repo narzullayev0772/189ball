@@ -6,7 +6,8 @@
     "blog": {
       "enabled": true,
       "mode": "auto",
-      "maxPerDay": 2
+      "maxPerDay": 1,
+      "maxPerWeek": 4
     },
     "seo": {
       "enabled": true,

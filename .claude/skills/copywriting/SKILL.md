@@ -44,21 +44,36 @@ style. Every post explains in order: what happened, why, who it touches, what th
 9th-grader or a parent understands it on the first read. The archetype decides the angle and the order, not the texture.
 
 - **Prose carries the post.** Paragraphs of 2–5 sentences linked by plain logic ("shuning uchun", "lekin", "bundan
-  tashqari"). Explain any term the reader may not know (Rasch modeli, ruxsatnoma) in one simple clause. At most **one** table or list per post, and only for real data (dates, scores,
-  a fee table). No bold-labelled bullets, no "**Nima qilish kerak:**" blocks repeated under every heading.
+  tashqari"). Explain any term the reader may not know (Rasch modeli, ruxsatnoma) in one simple clause. A news post has at most **one** table or list; an evergreen guide may have
+  **two**. Use them only for real data (dates, scores, fees, documents, exam parts). No bold-labelled bullets, no "**Nima qilish kerak:**" blocks repeated under every heading.
 - **Open with the news or the reader's situation, plainly.** The first two sentences say what happened and why it
   matters to this reader ("10-dekabrda Prezidentga taklif taqdim etildi: 11-sinf oxiridagi bitta imtihon ham bitiruv,
   ham oliy ta’limga qabul uchun hisobga olinadi."). No invented characters, no dramatic scene-setting.
-- **Few, clear headings.** 0–4 `##` headings per post that tell the reader what the section says ("Kimga va qachon
+- **Few, clear headings.** 0–4 `##` headings per news post, up to 6 in a guide, that tell the reader what the section says ("Kimga va qachon
   tegishli", "Sanalar nega o‘zgarishi mumkin"), not all questions, not all with colons. A short news post may have none.
 - **Name a source once, where it matters,** in the sentence ("BMBA 9-dekabrda e’lon qildi"), then stop repeating
-  "…xabariga ko‘ra" every paragraph; the rest live in "Manbalar". Our own estimate is said like a person says it
+  "…xabariga ko‘ra" every paragraph; the rest live in `sources:`, which the page shows under the post. Our own estimate is said like a person says it
   ("ish kunlarini sanasak, bu taxminan 31-dekabr"), not stamped "bu bizning hisobimiz".
 - **A short, clearly-ours judgement is allowed** when it helps the reader ("bu yangilik ko‘proq hozirgi 10-sinflarga
   tegishli"). Facts stay exactly as sourced.
 - **End on the concrete thing,** not a formula. No "maqolani yangilaymiz" + `<AppCta />` + same calculator line every
   time; vary it, and skip what doesn't fit.
 - **`<Lead>` is optional.** When used, it states the news and why it matters, in plain sentences, not an abstract.
+
+### Easy on the first read (owner, 2026-12-24)
+
+The owner wants posts that are very easy to understand and close to how people really write Uzbek.
+
+- **Answer first.** The first 2–3 sentences answer the title completely: the date, the sum, the yes or no. Someone who
+  reads only them leaves with the answer.
+- **One idea per sentence.** Aim for 8–14 words. The gate (`check-posts.mjs`) fails a uz sentence over 22 words and a ru
+  sentence over 25: split it, don't squeeze it.
+- **The everyday word wins:** "pul", not "mablag‘"; "berish", not "taqdim etish"; "o‘tadi", not "o‘tkazilishi
+  rejalashtirilgan" (unless it really is only planned).
+- **Talk to the reader about an action:** "Ro‘yxatdan o‘ting", not "ro‘yxatdan o‘tish amalga oshiriladi".
+- **Explain a term where it first appears,** in one short sentence, or leave the term out.
+- **Models:** `matematika-milliy-sertifikati-2027` (evergreen guide), `189-ball-qanday-olinadi` (rule explained). Read
+  one before writing; copy the clarity, not the shape.
 
 ### Natural written Uzbek, not translated English
 
@@ -164,7 +179,7 @@ fails, rewrite: make it plainer, add the one thing only we say (a calculation, a
 - [ ] Lead answers, doesn't repeat the title
 - [ ] `content/social/telegram/<slug>.html` exists, 300–900 chars, one link, allowed tags only, not the title+description
 - [ ] No fact, number or quote added for effect; every one is in `sources:`
-- [ ] Readable prose (§1a): prose carries it, ≤ 1 table/list, ≤ 4 clear headings, opens with the news, ends concrete
+- [ ] Readable prose (§1a): prose carries it, tables/lists and headings within the limits, first 2–3 sentences answer the title, ends concrete
 - [ ] Natural written Uzbek (§1a): no calques, colon labels, colloquial fillers or repeated attribution; passes the readability test
 - [ ] No AI tells from §4
 

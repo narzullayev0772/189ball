@@ -64,7 +64,7 @@ Then by hand, for pages changed in this run:
 
 | Check                       | How                                                                                             |
 | --------------------------- | ----------------------------------------------------------------------------------------------- |
-| Indexed?                    | `site:189ball.uz` search; Search Console "Pages" report (owner export or API if a key is given) |
+| Indexed?                    | Search Console "Pages" report (`browser` skill, from a desktop session). WebSearch `site:` is **not** proof: it showed nothing while 27 pages were indexed |
 | Rankings for target queries | WebSearch the query list from step 3; record our position (or "not in top 10")                  |
 | Live site healthy           | `curl -sI` each sitemap URL → 200; `robots.txt` not blocking; canonical tags unchanged          |
 | Competitors                 | New pages from the top-3 sites for our queries                                                  |

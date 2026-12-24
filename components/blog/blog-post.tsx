@@ -2,7 +2,7 @@ import "katex/dist/katex.min.css";
 
 import { siteConfig } from "@/config/site";
 import { renderMdx } from "@/lib/blog/mdx";
-import type { Post } from "@/lib/blog/posts";
+import { type Post, relatedPosts } from "@/lib/blog/posts";
 import { dictionaries, localeHref, localePath } from "@/locales";
 
 import { Subpage } from "../subpage";
@@ -17,6 +17,7 @@ export async function BlogPost({ post }: { post: Post }) {
     siteConfig.url,
   ).toString();
   const url = `${blogUrl}${post.slug}/`;
+  const related = relatedPosts(post);
   const content = await renderMdx(post.body, postComponents(locale));
 
   const jsonLd = {
@@ -107,6 +108,23 @@ export async function BlogPost({ post }: { post: Post }) {
                     className="hover:text-foreground underline"
                   >
                     {s.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {related.length > 0 && (
+          <section className="mt-12 border-t pt-6">
+            <h2 className="font-display text-lg font-semibold">{t.related}</h2>
+            <ul className="mt-3 flex flex-col gap-4">
+              {related.map((p) => (
+                <li key={p.slug}>
+                  <a
+                    href={`${localeHref(locale, siteConfig.pages.blog)}${p.slug}/`}
+                    className="hover:text-brand font-semibold text-balance"
+                  >
+                    {p.title}
                   </a>
                 </li>
               ))}

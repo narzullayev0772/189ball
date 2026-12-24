@@ -10,7 +10,7 @@ A skill may add rules; it may never relax these.
   decree, a date, a score rule), at most 1–2 short sentences, in quotation marks, with the source named.
 - **Facts are free, wording is not.** Dates, numbers, rules and names can be restated. Paragraphs, structure,
   headlines and images cannot be copied.
-- **Every piece names its sources** with a link (`sources:` in frontmatter, plus a "Manbalar / Источники" list).
+- **Every piece names its sources** with a link (`sources:` in frontmatter; the page shows them as "Manbalar / Источники").
 - **No images from sources.** Use our own OG image, our own diagrams (SVG/MDX), or nothing.
 - Official documents of state bodies (decrees, orders, official schedules) may be restated in full meaning,
   still with a link. **Textbooks are authored works**, even when the state hands them out for free; see §3.

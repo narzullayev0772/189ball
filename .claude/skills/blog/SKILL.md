@@ -11,6 +11,13 @@ Read `docs/content/rules.md` first. The core rule: **we summarise in our own wor
 
 - From the owner's request, or a **news round-up**: the latest items from the sources below that matter to
   abituriyents, school pupils or teachers. Skip politics, crime and anything not about education.
+- **About 7 posts in 10 are evergreen**: a page people search for all year (one subject's certificate, how the score is
+  counted, school quarters and holidays, documents for admission). About 3 in 10 are news, and only news that changes
+  a date, a rule or a step for our reader. News traffic is gone in a week; evergreen pages keep working.
+- **One post = one search query.** Write the query down first ("matematika milliy sertifikat 2027"), and put it in the
+  title, the first paragraph and the slug. If an existing post already answers it, improve that post.
+- Choose by demand: `automation/plan.md`, then the queries in the latest `docs/seo/log.md` entry.
+- **Updating an old post counts as the day's work** when its facts, title or answer got stale. Set `updated:`.
 - Check `content/blog/` so we don't write about the same thing twice. Update the old post instead (`updated:` field).
 
 ## 2. Research
@@ -65,20 +72,19 @@ $$
 $$
 
 <AppCta /> {/* link to the app / calculator, once per post */}
-
-## Manbalar
-
-- [BMBA — …](https://…)
 ```
+
+Do not add a "Manbalar" list to the body: the page builds it from `sources:`.
 
 Writing rules:
 
 - **Readable prose first (copywriting §1a, owner 2026-12-11: posts read as AI-written).** The archetype sets the angle
-  and order; the text is connected, plainly written prose, with at most one table or list and 0–4 clear headings.
+  and order; the text is connected, plainly written prose, with tables, lists and headings within the copywriting limits.
 - 300–900 words. The reader knows the answer by the end of the first or second paragraph.
 - Our own structure and wording (rules §1). Don't follow the source's paragraph order.
 - Math in LaTeX (`$…$` inline, `$$…$$` block). Write plain Markdown when no component is needed (`.md` is fine).
-- Link internally where it really helps: `/ball-hisoblash/`, subject pages, older posts.
+- **3–5 internal links** inside sentences where they help: `/ball-hisoblash/` and related posts (ru links get `/ru/`).
+  When a new post is the better answer, also link to it from 1–2 older posts.
 - ru: translate **our** uz text, adapting phrasing for Russian-speaking readers.
 - Telegram: write `content/social/telegram/<slug>.html` in the same PR (copywriting §3). The gate fails without it.
 - Printable version (rare, e.g. a formula sheet): also write `content/blog/<locale>/<slug>.tex` and build the PDF with
@@ -86,6 +92,7 @@ Writing rules:
 
 ## 4. Self-check before handing over
 
+- [ ] One search query chosen; it is in the title, first paragraph and slug; 3–5 internal links
 - [ ] No sentence copied (compare against each source; rules §1)
 - [ ] Every number/date has a source in `sources:`
 - [ ] uz and ru both exist, same slug, same facts

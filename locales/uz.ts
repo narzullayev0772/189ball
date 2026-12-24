@@ -242,6 +242,8 @@ export const uz = {
     empty: "Hozircha maqolalar yo‘q.",
     ctaTitle: "Bilimingizni DTM formatidagi testda tekshiring",
     ctaCalculator: "Ballni hisoblash",
+    ctaInstall: "Ilovani o‘rnatish",
+    related: "Yana o‘qing",
     rss: "RSS",
   },
   cta: {
