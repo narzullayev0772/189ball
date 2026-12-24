@@ -1,10 +1,12 @@
 // The mechanical half of the tests-factory skill: checks a question pack, hides the key from the solvers,
-// compares their answers with it, and uploads what survived as a DRAFT test. It has no publish command.
+// compares their answers with it, and uploads what survived as a DRAFT test. Only a free test that
+// went through all of it can be published, and only while the owner keeps pipelines.tests.mode at "auto".
 //
 //   node scripts/tests/pack.mjs status                     this week's count, robot topics so far
 //   node scripts/tests/pack.mjs prepare <pack.json>        → <dir>/blind.json (for solvers), <dir>/key.json
 //   node scripts/tests/pack.mjs verify <dir> <a.json> <b.json>  → <dir>/verified.json, <dir>/rejected.json
 //   node scripts/tests/pack.mjs upload <dir>               → a DRAFT test in the admin panel
+//   node scripts/tests/pack.mjs publish <dir>              that uploaded test → students (mode "auto" only)
 //
 // This repo is public: packs, keys and solver answers live in $TESTS_DIR (outside the repo), never in git.
 import { createHash } from "node:crypto";
@@ -294,8 +296,26 @@ async function upload(dir) {
   console.log(`DRAFT ${state.testId}: ${saved.titleUz} (${n} questions)`);
 }
 
-const commands = { status, prepare, verify, upload };
-const arity = { status: 0, prepare: 1, verify: 3, upload: 1 };
+async function publish(dir) {
+  if (pipeline("tests").mode !== "auto")
+    return console.log('mode is not "auto": the test stays a DRAFT');
+  const pack = read(join(dir, "verified.json"));
+  const state = read(join(dir, "uploaded.json"));
+  if (pack.solvers?.length !== 2 || !state.done)
+    fail("only a verified and fully uploaded test can be published");
+  const test = await api("GET", `/admin/tests/${state.testId}`);
+  if (test.publication !== "DRAFT")
+    return console.log(`nothing to do: ${state.testId} is ${test.publication}`);
+  if (test.practicePrice !== 0) fail("not a free test: the owner publishes it");
+  const live = await api("POST", `/admin/tests/${state.testId}/publish`);
+  if (live.publication !== "PUBLISHED") fail(`still ${live.publication}`);
+  console.log(`PUBLISHED ${live.id}: ${live.titleUz}`);
+}
+
+const commands = { status, prepare, verify, upload, publish };
+const arity = { status: 0, prepare: 1, verify: 3, upload: 1, publish: 1 };
 if (!commands[cmd] || args.length !== arity[cmd])
-  fail("usage: status | prepare <pack> | verify <dir> <a> <b> | upload <dir>");
+  fail(
+    "usage: status | prepare <pack> | verify <dir> <a> <b> | upload <dir> | publish <dir>",
+  );
 await commands[cmd](...args);
