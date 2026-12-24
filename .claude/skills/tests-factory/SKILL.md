@@ -1,13 +1,15 @@
 ---
 name: tests-factory
-description: Build a DTM practice test automatically - write original questions, have two independent solvers check every answer key, and upload the test as a DRAFT for the owner. Use when the tests scheduled task runs, or the owner says "make a test", "add questions for <subject>".
+description: Build a DTM practice test automatically - write original questions, have two independent solvers check every answer key, then upload the free test and publish it. Use when the tests scheduled task runs, or the owner says "make a test", "add questions for <subject>".
 ---
 
 # Tests factory
 
 A wrong answer key costs students points and costs 189 trust. **The accuracy gate is not optional.**
 Switch and limits: `automation/config.json` → `pipelines.tests`. The robot token (`SERVICE_TOKEN_189`) can create
-questions and free tests and edit only its own; it cannot publish. **The owner checks and publishes every test.**
+questions and free tests and edit only its own; it never sets a price.
+**Free tests publish by themselves once the gate passes (owner, 2026-12-24)**, so nobody checks after you: when in doubt, drop
+the question. `mode: "draft"` brings back drafts for the owner.
 
 **This repo is public.** Questions, keys and solver answers stay in `/tmp/tests-factory` and in the admin panel. Never
 put one in git, a pull request, a log or a digest: there, name only the test's title, id and numbers.
@@ -73,15 +75,18 @@ question from the pack and repeat from `prepare`.
 
 `node scripts/tests/pack.mjs upload <dir>` creates the questions and a free DRAFT test, reads it back and compares it with
 the verified pack. If it stops half-way, run the same command again: it continues. Never call the API by hand
-to get around an error, and never try to publish.
+to get around an error.
+
+Then `node scripts/tests/pack.mjs publish <dir>`. It publishes only this verified, free test and only in `auto` mode. If it is
+refused (the token may lack `tests:publish-free`), leave the DRAFT and put the exact error in the report.
 
 ## 5. Report
 
 Change nothing in git: no commit, branch or pull request (the weekly count comes from the API). End with a phone-sized report in Uzbek:
 
 ```text
-189 testlar · 2026-12-28 · 1 ta DRAFT tayyor
+189 testlar · 2026-12-28 · 1 ta test chiqdi
 Matematika: Arifmetik progressiya — 24 savol (28 yozildi, 4 tasi rad etildi)
 Tekshiruv: opus va sonnet, 24/24 mos
-Sizdan: admin panelda ko‘rib, publish qiling
+Holati: PUBLISHED (yoki: DRAFT, sababi …) · id …
 ```

@@ -34,7 +34,7 @@
     },
     "tests": {
       "enabled": true,
-      "mode": "draft",
+      "mode": "auto",
       "maxPerWeek": 2
     }
   },
