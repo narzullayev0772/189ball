@@ -18,13 +18,14 @@ secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/co
 
 ## Schedule (Asia/Tashkent)
 
-| When             | Job                                                                               |
-| ---------------- | --------------------------------------------------------------------------------- |
-| Daily 06:10      | Daily run (§1)                                                                    |
-| Monday           | Also: textbooks link check; teacher plans "this week" check                       |
-| Sunday 18:40     | Weekly run (§3)                                                                   |
-| 15 August        | Teacher plans and textbooks for the new school year                               |
-| After each merge | IndexNow (+ Telegram) via `scripts/social/announce.mjs`, run by this session (§2) |
+| When             | Job                                                                                    |
+| ---------------- | -------------------------------------------------------------------------------------- |
+| Daily 06:10      | Daily run (§1)                                                                         |
+| Monday           | Also: textbooks link check; teacher plans "this week" check                            |
+| Sunday 18:40     | Weekly run (§3)                                                                        |
+| Tue, Fri 13:10   | Tests: its own scheduled task, `tests-factory` skill. The daily run never builds tests |
+| 15 August        | Teacher plans and textbooks for the new school year                                    |
+| After each merge | IndexNow (+ Telegram) via `scripts/social/announce.mjs`, run by this session (§2)      |
 
 ## 1. Daily run
 
