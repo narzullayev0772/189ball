@@ -244,6 +244,8 @@ export const ru: Dictionary = {
     empty: "Пока статей нет.",
     ctaTitle: "Проверьте свои знания на тесте в формате ДТМ",
     ctaCalculator: "Посчитать балл",
+    ctaInstall: "Установить приложение",
+    related: "Читайте также",
     rss: "RSS",
   },
   cta: {

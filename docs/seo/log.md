@@ -2,6 +2,32 @@
 
 Weekly watch (`seo` skill §5). Newest entry on top. The digest reports only changes from the previous entry.
 
+## 2026-12-24 (Search Console, owner's desktop session)
+
+**Correction:** the earlier entries say the site is not indexed. That came from WebSearch `site:` and is wrong. Search Console
+shows **27 pages indexed, 15 not**: 14 "Discovered – currently not indexed" (Google knows them but has not crawled them) and
+1 "Crawled – currently not indexed". The sitemap is read successfully (22 December, 42 pages).
+
+**Performance, last 3 months:** 8 clicks, 653 impressions, CTR 1.2%, average position 6.6.
+
+| Page                                              | Impressions |
+| ------------------------------------------------- | ----------- |
+| /                                                 | 215         |
+| /ru/blog/qishki-tatil-2026-2027/                  | 153         |
+| /ru/blog/milliy-sertifikat-natijalari-noyabr-2026/ | 125 (0 clicks) |
+| /blog/qishki-tatil-2026-2027/                     | 70          |
+
+**Queries:** "189" 69, "qishki dam olish kunlari" 16, "189 ball" 11, "dtm 189 ball test" 8, plus many Russian queries about when
+the school quarters end and the spring break starts. Topics from these are in `automation/plan.md`.
+
+**Not indexed and important:** both calculator pages, `/ru/`, `/install/`, `189-ball-qanday-olinadi`.
+
+**Indexing requested today (7):** /ball-hisoblash/, /ru/, /ru/ball-hisoblash/, /install/, /blog/189-ball-qanday-olinadi/,
+/blog/milliy-sertifikat-2027-jadvali/, /blog/oqishni-kochirish-yanvar-2027/.
+
+**Fixes made:** calculator and blog links in the header of every inner page, "read next" links under every post, the source list no
+longer shown twice, the post's app button now leads to `/install/`.
+
 ## 2026-12-23 (weekly; the 20 December run did not happen)
 
 **Change since 2026-12-13:** 40 → 42 sitemap URLs (1 new post, uz + ru, on 14 Dec; nothing since); still not indexed;

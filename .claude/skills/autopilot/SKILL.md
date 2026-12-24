@@ -14,6 +14,8 @@ secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/co
    `enabled: false` is skipped. `mode: "draft"` → do the work, open the pull request, but **do not enable auto-merge**
    and do not post to social networks.
 2. Read the last digest (`automation/digests/`) for unfinished work and owner notes.
+   **Missed runs:** compare the date of the last digest with today. If a day is missing, put it first in the digest
+   ("⚠ 15–22 dekabr: ishlamadi") with the cause if you can see it. A run that never started can't report itself.
 3. Respect limits (`maxPerDay`, `maxPerWeek`), counted in `automation/log/`.
 
 ## Schedule (Asia/Tashkent)
@@ -31,11 +33,15 @@ secrets: `189-server/docs/landing/automation.md` (private repo). Rules: `docs/co
 
 | Order | Pipeline                 | Steps                                                                                                                                                                         |
 | ----- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1     | blog                     | `blog` + `copywriting` skills: today's news → researcher → writer (rotated archetype, Telegram text) → reviewer. Run `node scripts/content/overlap.mjs` against every source. |
+| 1     | blog                     | `blog` + `copywriting` skills: topic from the plan (about 7 in 10 evergreen, 3 in 10 news; `blog` §1) → researcher → writer (rotated archetype, Telegram text) → reviewer. Run `node scripts/content/overlap.mjs` against every source. |
 | 2     | textbooks / teacherPlans | Only on the days in the schedule below; `textbooks` / `teacher-plans` skills; link checks.                                                                                    |
 | 3     | seo                      | `pnpm seo`; errors become frontend-dev fixes in the same run.                                                                                                                 |
 | 4     | publish                  | One branch `auto/<date>`, one pull request to `main`, then merge only after the gates pass in this session (§2)                                                               |
 | 5     | digest                   | Write `automation/digests/<date>.md` and end the session with its summary (the owner reads it in the app).                                                                    |
+
+**Pace:** 3–4 good posts a week (`maxPerWeek`), not two every day. On a day without a new post, improve one old post:
+answer the title faster, split long sentences, add internal links, correct stale facts. If neither is worth doing,
+publish nothing and say so in the digest.
 
 **Voice (owner, 2026-12-11):** posts must read as written by a person: clear, readable prose in natural written Uzbek, per
 `copywriting` §1a. The reviewer sends back anything with the old form-filled shape. The scheduled prompt that starts
@@ -68,7 +74,8 @@ gh api -X PUT repos/narzullayev0772/189ball/pulls/<n>/merge -f merge_method=squa
 
 - `seo` skill §5: indexing, rankings, broken links → `docs/seo/log.md`.
 - `social` skill: Instagram insights + Telegram stats → what worked, what to post more of.
-- Plan next week: 5–10 topics from search demand and news → `automation/plan.md`. The owner can edit it from the app.
+- Plan next week: 5–10 topics from search demand (Search Console queries in the log first) and news, each with its
+  target query → `automation/plan.md`. The owner can edit it from the app.
 
 ## 4. The digest (what the owner sees)
 

@@ -5,6 +5,10 @@ import { siteConfig } from "@/config/site";
 import { dictionaries, type Locale, localeHref } from "@/locales";
 
 import { StoreButtons } from "../store-buttons";
+import { Button } from "../ui/button";
+
+// Until a store listing is public, the install guide is the only way to get the app.
+const STORES_LIVE = Boolean(siteConfig.appStoreUrl || siteConfig.googlePlayUrl);
 
 // The only components a post may use (lib/blog/mdx.tsx enforces the list).
 export function postComponents(locale: Locale): MDXComponents {
@@ -20,7 +24,15 @@ export function postComponents(locale: Locale): MDXComponents {
         <p className="font-display text-foreground text-xl font-bold tracking-tight text-balance">
           {t.blog.ctaTitle}
         </p>
-        <StoreButtons t={t.store} />
+        {STORES_LIVE ? (
+          <StoreButtons t={t.store} />
+        ) : (
+          <Button asChild size="lg">
+            <a href={localeHref(locale, siteConfig.pages.install)}>
+              {t.blog.ctaInstall}
+            </a>
+          </Button>
+        )}
         <a
           href={localeHref(locale, siteConfig.pages.calculator)}
           className="text-brand font-semibold hover:underline"

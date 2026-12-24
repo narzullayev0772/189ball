@@ -19,6 +19,9 @@ export interface Post {
   body: string;
 }
 
+// The page lists `sources` from the frontmatter, so the list a post also carries at the end of its body is dropped.
+const SOURCES_SECTION = /^## (?:Manbalar|Источники)\s*\n[\s\S]*$/m;
+
 const ROOT = join(process.cwd(), "content", "blog");
 
 // YAML turns 2026-12-02 into a Date; posts keep plain "YYYY-MM-DD" strings.
@@ -46,7 +49,7 @@ function read(locale: Locale, file: string): Post {
     tags: (fm.tags as string[] | undefined) ?? [],
     audience: String(fm.audience ?? ""),
     sources: (fm.sources as Post["sources"] | undefined) ?? [],
-    body: match[2],
+    body: match[2].replace(SOURCES_SECTION, ""),
   };
 }
 
@@ -71,4 +74,15 @@ export function pairedSlugs(locale: Locale): string[] {
   return getPosts(locale)
     .map((p) => p.slug)
     .filter((s) => theirs.has(s));
+}
+
+// Posts to read next: most shared tags first, then newest. Only published pairs.
+export function relatedPosts(post: Post, count = 3): Post[] {
+  const paired = new Set(pairedSlugs(post.locale));
+  const shared = (p: Post) =>
+    p.tags.filter((tag) => post.tags.includes(tag)).length;
+  return getPosts(post.locale)
+    .filter((p) => p.slug !== post.slug && paired.has(p.slug))
+    .sort((a, b) => shared(b) - shared(a) || b.date.localeCompare(a.date))
+    .slice(0, count);
 }

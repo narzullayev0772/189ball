@@ -9,15 +9,26 @@ Written 23–24 December: the January language session and the whole first-half 
 milliy-sertifikat-2027-jadvali; November results (with the appeal deadline) in milliy-sertifikat-natijalari-noyabr-2026;
 grade 10 → technical college in 10-sinfdan-texnikumga-kochirish.
 
-1. President's address on 25 December: what it changes for schools and admission, only if it names something concrete
-2. To‘rt haftalik qishki ta’tilda DTMga tayyorgarlik rejasi (21-dekabr – 17-yanvar)
-3. Fizika va geografiya milliy sertifikati: ro‘yxat 28-dekabr – 11-yanvar, imtihon 23-yanvar – 5-fevral (talimxabarlari.uz/85456)
-4. Dekabr sessiyasi ruxsatnomasi: ona tili 25–27-dekabr va 6-yanvar, tarix 25, 28–30-dekabr;
-   my.gov.uz «Mening arizalarim» (talimxabarlari.uz/85446) — only if written by 25 December
-5. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisobga olinadi (links to /ball-hisoblash/)
-6. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi (ru: калькулятор баллов ДТМ)
-7. O‘qishni ko‘chirish, 10–20-yanvar: check whether the longer break moves the dates; update the existing post if so
-8. Chet tili dekabr natijalari: when BMBA announces, update the existing post
+Topic mix since 24 December: about 7 in 10 evergreen, 3 in 10 news (`blog` skill §1). The query in brackets is the one the
+post must answer. "SC" = seen in Search Console, `docs/seo/log.md` 2026-12-24.
 
-SEO page proposals for the owner (not built without approval): per-subject milliy sertifikat pages (like
-infoedu.uz/milliy-sertifikat/<fan>); "ballim bilan qayerga kiraman" lookup (like mentalaba.uz/ru/calculator).
+Written 24 December: matematika-milliy-sertifikati-2027 [matematika milliy sertifikat 2027], the model for the subject posts.
+
+1. Fizika milliy sertifikati 2027 [fizika milliy sertifikat 2027]: ro‘yxat 28-dekabr – 11-yanvar, so publish by 28 December
+2. O‘quv yili choraklari va ta’tillar 2026–2027 [qishki dam olish kunlari; когда закончится третья четверть; весенние каникулы 2027] SC:
+   one page for the whole year, uz + ru; link it from qishki-tatil-2026-2027
+3. DTM 189 ball test: test qanday tuzilgan, qayerda mashq qilish mumkin [dtm 189 ball test] SC
+4. Biologiya va kimyo milliy sertifikati 2027 [biologiya / kimyo milliy sertifikat 2027]: ro‘yxat 28-dekabr – 23-yanvar; two posts
+5. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
+6. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
+7. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral
+
+News, only if it changes something for our reader:
+
+- President's address on 25 December, if it names something concrete for schools or admission
+- O‘qishni ko‘chirish, 10–20-yanvar: check whether the longer break moves the dates; update the existing post if so
+- Chet tili dekabr natijalari: when BMBA announces, update the existing post
+
+Old posts to improve: milliy-sertifikat-natijalari-noyabr-2026 (ru: 125 impressions, 0 clicks: title and first lines).
+
+SEO page proposals for the owner (not built without approval): "ballim bilan qayerga kiraman" lookup (like mentalaba.uz/ru/calculator).

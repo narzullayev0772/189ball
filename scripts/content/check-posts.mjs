@@ -2,7 +2,7 @@
 // Gate for automated publishing: every changed post must pass the copy check against its own sources.
 //   node scripts/content/check-posts.mjs [baseRef=origin/main]
 // Also checks the rules a machine can check: uz + ru pair, title/description length, at least one source,
-// and for a new uz post its hand-written Telegram text (copywriting skill §3).
+// no over-long sentences (copywriting §1a), and for a new uz post its hand-written Telegram text (copywriting skill §3).
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 
@@ -39,6 +39,19 @@ const fail = (file, msg) => {
   console.log(`✗ ${file}: ${msg}`);
 };
 
+// Longest sentence a phone reader follows on the first read. Russian needs a few more words for the same thought.
+const MAX_WORDS = { uz: 22, ru: 25 };
+const longSentences = (text, max) =>
+  text
+    .replace(/^---[\s\S]*?\n---/, "") // frontmatter
+    .replace(/^## (?:Manbalar|Источники)[\s\S]*$/m, "") // the source list
+    .replace(/\$\$[\s\S]*?\$\$/g, "") // math blocks
+    .replace(/\]\([^)]*\)/g, "]") // link targets
+    .split("\n")
+    .filter((line) => !/^\s*(\||#)/.test(line)) // tables and headings
+    .flatMap((line) => line.split(/(?<=[.!?…])\s+(?=[\p{Lu}\p{N}«"“[])/u))
+    .filter((s) => (s.match(/[\p{L}\p{N}‘’'-]+/gu) ?? []).length > max);
+
 for (const file of changed) {
   const text = readFileSync(file, "utf8");
   const fm = text.match(/^---\n([\s\S]*?)\n---/)?.[1] ?? "";
@@ -56,6 +69,9 @@ for (const file of changed) {
       `description must be 120–160 characters (${description.length})`,
     );
   if (!sources.length) fail(file, "no sources in frontmatter");
+  const max = MAX_WORDS[file.includes("/uz/") ? "uz" : "ru"];
+  for (const s of longSentences(text, max))
+    fail(file, `sentence over ${max} words, split it: "${s.slice(0, 90)}…"`);
   const twin = file.replace(
     /\/(uz|ru)\//,
     (_, l) => `/${l === "uz" ? "ru" : "uz"}/`,
