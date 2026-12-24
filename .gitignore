@@ -42,3 +42,5 @@ next-env.d.ts
 .netlify
 .lighthouseci/
 .agents-state/
+# question packs and keys must never reach this public repo
+/tests-factory/
