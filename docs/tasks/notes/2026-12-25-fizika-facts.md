@@ -11,5 +11,6 @@
 | 45 tasks, 150 minutes; 1–32 closed, 33–35 matching, 36–45 open (a, b) | talimtelekanali.uz/uz/milliy-sertifikat/fizika/ (cites the BMBA specification) | news |
 
 Not readable from this session: BMBA sample and specification (gov.uz 403, api-portal.gov.uz blocked, uzbmb.uz resets), so
-the format is attributed to Ta’lim telekanali. Its own mock test is not linked from the text.
+the format was confirmed second-hand: that page and a web search extract of BMBA's specification PDF agree. The post cites
+BMBA's specification page; the mock-test page sells test variants, so it is not linked (rules §2).
 Ours: 21 working days after 5 February is about 9 March (8 March is a holiday), before maths sign-up closes on 3 April.

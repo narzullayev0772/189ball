@@ -13,9 +13,15 @@ Archetypes: blog Taqqoslash (computer or paper), contrast hook (last 2: Javob-bi
 Telegram Eslatma, contrast hook (last 3: Muddat, Savol, Muddat; hooks: number, question, deadline).
 Done when:
 
-- [ ] Fact sheet; each fact with a URL, official vs news marked
-- [ ] uz + ru post, 300–900 words, title ≤ 60, description 120–160
-- [ ] Telegram text, 300–900 chars, one link
-- [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm build passes
+- [x] Fact sheet; each fact with a URL, official vs news marked
+- [x] uz + ru post, 300–900 words, title ≤ 60, description 120–160
+- [x] Telegram text, 300–900 chars, one link
+- [x] node scripts/content/check-posts.mjs origin/main passes; pnpm build passes
 
-Status: claude (no agent available, 2026-12-25 01:15)
+Status: approved (Claude, 2026-12-25; dispatch exit 75 for researcher, writer, reviewer)
+
+## Review
+
+Separate reviewer subagent, verdict "fix", all nine points applied: discount wording (family members, employment contract),
+last payment day, maths link dates, missing admission source, heading, latest result date, one unexplained term, one
+closing takeaway. The mock-test page was replaced by the official specification page as the format source.
