@@ -78,7 +78,13 @@ export function CalculatorPage({ locale }: { locale: Locale }) {
           </p>
         </div>
 
-        <BallCalculator t={c} />
+        <BallCalculator
+          t={c}
+          admission={{
+            text: t.admission.link,
+            href: localeHref(locale, siteConfig.pages.admission),
+          }}
+        />
 
         <section className="flex max-w-2xl flex-col gap-4">
           <h2 className="font-display text-2xl font-bold tracking-tight">

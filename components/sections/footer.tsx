@@ -28,12 +28,20 @@ export default function FooterSection({
                 {t.footer.tagline}
               </p>
             </div>
-            <a
-              href={siteConfig.telegramUrl}
-              className="text-muted-foreground hover:text-foreground text-sm transition-colors"
-            >
-              {t.store.telegram}
-            </a>
+            <div className="text-muted-foreground flex flex-wrap gap-x-6 gap-y-2 text-sm">
+              <a
+                href={localeHref(locale, siteConfig.pages.admission)}
+                className="hover:text-foreground transition-colors"
+              >
+                {t.admission.breadcrumb}
+              </a>
+              <a
+                href={siteConfig.telegramUrl}
+                className="hover:text-foreground transition-colors"
+              >
+                {t.store.telegram}
+              </a>
+            </div>
           </div>
           <FooterBottom>
             <div>{t.footer.copyright}</div>

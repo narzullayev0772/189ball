@@ -103,6 +103,14 @@ export function buildCalculatorMetadata(locale: Locale): Metadata {
   );
 }
 
+export function buildAdmissionMetadata(locale: Locale): Metadata {
+  return buildPageMetadata(
+    locale,
+    siteConfig.pages.admission,
+    dictionaries[locale].admission.meta,
+  );
+}
+
 export function buildBlogMetadata(locale: Locale): Metadata {
   return buildPageMetadata(
     locale,

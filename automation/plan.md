@@ -29,6 +29,18 @@ News, only if it changes something for our reader:
 - O‘qishni ko‘chirish, 10–20-yanvar: check whether the longer break moves the dates; update the existing post if so
 - Chet tili dekabr natijalari: when BMBA announces, update the existing post
 
-Old posts to improve: milliy-sertifikat-natijalari-noyabr-2026 (ru: 125 impressions, 0 clicks: title and first lines).
+Rewritten 25 December: milliy-sertifikat-natijalari-noyabr-2026 (title and first lines; ru had 125 impressions, 0 clicks).
+Check its clicks in Search Console in mid-January.
 
-SEO page proposals for the owner (not built without approval): "ballim bilan qayerga kiraman" lookup (like mentalaba.uz/ru/calculator).
+## When the app is live in the stores (owner approved 25 December; do not start before)
+
+- [ ] `config/site.ts`: fill `appStoreUrl` and `googlePlayUrl`; check the buttons on home, the calculator and `/install/`
+- [ ] JSON-LD: add `MobileApplication` (name, operatingSystem, store URLs, free offer) to home and `/install/`. Add
+      `aggregateRating` only from real store ratings
+- [ ] Texts that say "Tez orada" / "Скоро" in `locales/uz.ts` and `ru.ts` (`hero.comingSoon`, `store.soon`)
+- [ ] Request indexing of `/`, `/ru/` and `/install/` in Search Console
+
+## Once a year
+
+- [ ] Autumn 2027, when BMBA updates dataset 4-007-0006: rerun `scripts/content/passing-scores.mjs` with the new `YEAR`, then
+      update the year, dates and minimum scores in `admission` (`locales/`) and `lib/passing-scores.ts`

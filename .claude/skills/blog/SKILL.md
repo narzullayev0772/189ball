@@ -18,6 +18,9 @@ Read `docs/content/rules.md` first. The core rule: **we summarise in our own wor
   title, the first paragraph and the slug. If an existing post already answers it, improve that post.
 - Choose by demand: `automation/plan.md`, then the queries in the latest `docs/seo/log.md` entry.
 - **Updating an old post counts as the day's work** when its facts, title or answer got stale. Set `updated:`.
+- **The title is the reader's problem, as they would type it into Google** (owner, 2026-12-25): "Milliy sertifikat
+  natijasini qayerdan ko‘rish mumkin?", not "Milliy sertifikat natijalari chiqdi: noyabr 2026". The first line answers
+  that question, or, when there is no short answer, asks it in more detail. Model: `milliy-sertifikat-natijalari-noyabr-2026`.
 - Check `content/blog/` so we don't write about the same thing twice. Update the old post instead (`updated:` field).
 
 ## 2. Research
