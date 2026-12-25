@@ -1,5 +1,6 @@
 import { siteConfig } from "@/config/site";
 import { getPosts, pairedSlugs } from "@/lib/blog/posts";
+import { breadcrumbList } from "@/lib/breadcrumb";
 import { dictionaries, type Locale, localeHref } from "@/locales";
 
 import { Subpage } from "../subpage";
@@ -13,6 +14,16 @@ export function BlogIndex({ locale }: { locale: Locale }) {
 
   return (
     <Subpage locale={locale}>
+      <script
+        type="application/ld+json"
+        // Our own dictionary content; "<" escaped so it cannot close the tag.
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            ...breadcrumbList(locale, t.breadcrumb, siteConfig.pages.blog),
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="max-w-container mx-auto flex flex-col gap-12 px-4 py-12 sm:py-16">
         <div className="flex max-w-2xl flex-col gap-4">
           <h1 className="font-display text-3xl leading-tight font-bold tracking-tight sm:text-5xl">

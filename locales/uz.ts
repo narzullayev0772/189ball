@@ -225,6 +225,100 @@ export const uz = {
     ctaTitle: "Ballingizni haqiqiy test bilan tekshiring",
     link: "Ballingizni hisoblang",
   },
+  admission: {
+    meta: {
+      title: "Ballim bilan qayerga kiraman? Kirish ballari 2026",
+      description:
+        "Ballingizni kiriting va 2026-yilgi o‘tish ballari bo‘yicha qaysi oliygoh va yo‘nalishga grant yoki kontrakt asosida yetishini darhol ko‘ring.",
+    },
+    breadcrumb: "Kirish ballari",
+    title: "Ballim bilan qayerga kiraman?",
+    description:
+      "DTM ballingizni yozing. 2026-yilgi qabulda shu ball yetgan oliygoh va yo‘nalishlar chiqadi. Ro‘yxatda 106 ta davlat oliygohi va filiali bor.",
+    calculatorLink: "Ballingizni bilmaysizmi? Avval hisoblang →",
+    score: "Ballingiz",
+    search: "Oliygoh yoki yo‘nalish",
+    searchPlaceholder: "Samarqand psixologiya",
+    form: "Ta’lim shakli",
+    language: "Ta’lim tili",
+    any: "Hammasi",
+    // Order fixed by scripts/content/passing-scores.mjs (FORMS, LANGS).
+    forms: ["Kunduzgi", "Kechki", "Masofaviy", "Dual"],
+    languages: [
+      "O‘zbek",
+      "Rus",
+      "Qoraqalpoq",
+      "Qozoq",
+      "Tojik",
+      "Turkman",
+      "Qirg‘iz",
+    ],
+    grantOnly: "Faqat grantga yetadiganlari",
+    prompt: "Ballingizni kiriting, mos yo‘nalishlar shu yerda chiqadi.",
+    invalid: "Ball 0 dan 189 gacha bo‘lishi kerak.",
+    tooLow:
+      "Bu ball 2026-yilgi eng past chegaradan ham kam. Kontrakt uchun kamida 56,7 ball, grant uchun 68 ball kerak edi.",
+    loading: "Yuklanmoqda…",
+    failed: "Ma’lumot yuklanmadi. Internetni tekshirib, sahifani yangilang.",
+    found: "{n} ta variant topildi. Ballingizga eng yaqinlari birinchi turadi.",
+    nothing:
+      "Bu ball va filtrlar bo‘yicha variant topilmadi. Filtrlarni kengaytirib ko‘ring.",
+    grant: "Grant",
+    contract: "Kontrakt",
+    places: "o‘rin",
+    noPlaces: "o‘rin yo‘q",
+    reached: "yetadi",
+    more: "Yana ko‘rsatish",
+    bandsTitle: "Necha ball nechta yo‘nalishga yetadi",
+    bandsText:
+      "Bitta yo‘nalish har bir oliygoh, ta’lim shakli va ta’lim tili uchun alohida sanalgan. Fanlar hisobga olinmagan, shuning uchun sizga mos variantlar bundan kam bo‘ladi.",
+    bandScore: "Ball",
+    faq: [
+      {
+        question: "2027-yilda ham shu ballar bo‘ladimi?",
+        answer:
+          "Yo‘q, o‘tish bali har yili o‘zgaradi. U o‘rinlar soniga va abituriyentlar to‘plagan ballga bog‘liq. Bu ro‘yxat 2026-yilgi qabul natijasi, undan mo‘ljal sifatida foydalaning.",
+      },
+      {
+        question: "Ballim yetsa, istalgan yo‘nalishga topshira olamanmi?",
+        answer:
+          "Yo‘q. Har bir yo‘nalishning o‘z mutaxassislik fanlari bor, ball aynan shu fanlardan yig‘iladi. Ayrim yo‘nalishlarda ijodiy imtihon ham bor. Ro‘yxatda fanlar ko‘rsatilmagan, ularni hujjat topshirishdan oldin tekshiring.",
+      },
+      {
+        question: "Grant va kontrakt uchun eng kam ball qancha?",
+        answer:
+          "2026-yilgi qabulda grant uchun kamida 68 ball, kontrakt uchun kamida 56,7 ball kerak edi. Undan past ball bilan tanlovda qatnashib bo‘lmaydi.",
+      },
+      {
+        question: "Xususiy oliygohlar nega yo‘q?",
+        answer:
+          "Bilim va malakalarni baholash agentligi e’lon qilgan ro‘yxatda faqat davlat oliygohlari bor. Xususiy oliygohlar qabulni o‘zi o‘tkazadi, shartlarini ularning o‘zidan so‘rang.",
+      },
+    ],
+    readMore: "Tanlashdan oldin o‘qib chiqing:",
+    readMoreLinks: [
+      {
+        href: "/blog/otm-milliy-reytingi-2026/",
+        text: "oliygohlarning milliy reytingi",
+      },
+      {
+        href: "/blog/189-ball-qanday-olinadi/",
+        text: "sertifikat bilan ballni oshirish",
+      },
+      {
+        href: "/blog/oqishni-kochirish-yanvar-2027/",
+        text: "boshqa oliygohga o‘qishni ko‘chirish",
+      },
+    ],
+    tableTitle: "Oliygohlar bo‘yicha eng past o‘tish ballari, 2026",
+    tableText:
+      "Har bir oliygohning eng oson kirilgan yo‘nalishidagi ball. Boshqa yo‘nalishlarda ball yuqoriroq.",
+    university: "Oliygoh",
+    source:
+      "Manba: Bilim va malakalarni baholash agentligi, ochiq ma’lumotlar to‘plami 4-007-0006 (2026-yil 3-dekabrda yangilangan):",
+    ctaTitle: "Ballingizni oshirish uchun test yechib ko‘ring",
+    link: "Shu ball bilan qayerga kirish mumkin",
+  },
   blog: {
     meta: {
       title: "Blog: DTM, qabul va ta’lim yangiliklari",

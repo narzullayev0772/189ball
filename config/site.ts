@@ -15,11 +15,14 @@ export const siteConfig = {
   // Used by /install/ only while googlePlayUrl is empty (before the public release).
   betaGroupUrl: "https://groups.google.com/g/ball189-beta",
   betaOptInUrl: "https://play.google.com/apps/testing/uz.ball189.ball189",
+  // Where the passing scores come from (scripts/content/passing-scores.mjs).
+  passingScoresSource: "https://data.egov.uz/data/611122b5db32b99538e08274",
   // Public contact, also the Google Play listing's contact email.
   contactEmail: "alishernarzullayev7777@gmail.com",
   // Site pages besides home and legal (uz path; ru gets the /ru prefix).
   pages: {
     calculator: "/ball-hisoblash/",
+    admission: "/ballim-bilan-qayerga-kiraman/",
     blog: "/blog/",
     install: "/install/",
   },

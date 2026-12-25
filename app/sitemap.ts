@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...entries("/", 1, "monthly"),
     ...entries(siteConfig.pages.calculator, 0.8, "yearly"),
+    ...entries(siteConfig.pages.admission, 0.8, "yearly"),
     ...entries(siteConfig.pages.blog, 0.7, "daily"),
     ...entries(siteConfig.pages.install, 0.6, "monthly"),
     ...pairedSlugs("uz")

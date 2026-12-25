@@ -70,3 +70,13 @@
   for = "/ru/install/opengraph-image-*"
   [headers.values]
     Content-Type = "image/png"
+
+[[headers]]
+  for = "/ballim-bilan-qayerga-kiraman/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/ballim-bilan-qayerga-kiraman/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"

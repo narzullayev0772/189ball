@@ -5,6 +5,7 @@ import { useState } from "react";
 import type { Dictionary } from "@/locales";
 
 import { Button } from "../ui/button";
+import { Input } from "../ui/input";
 import { BLOCKS, formatScore, roundScore } from "./score";
 
 type Field = { key: string; label: string; block: keyof typeof BLOCKS };
@@ -12,7 +13,13 @@ type Field = { key: string; label: string; block: keyof typeof BLOCKS };
 const clamp = (value: number, max: number) =>
   Number.isFinite(value) ? Math.min(Math.max(Math.trunc(value), 0), max) : 0;
 
-export function BallCalculator({ t }: { t: Dictionary["calculator"] }) {
+export function BallCalculator({
+  t,
+  admission,
+}: {
+  t: Dictionary["calculator"];
+  admission: { text: string; href: string };
+}) {
   const groups: { title: string; fields: Field[] }[] = [
     {
       title: t.mandatory,
@@ -65,7 +72,7 @@ export function BallCalculator({ t }: { t: Dictionary["calculator"] }) {
                       {formatScore(points(field))} {t.points}
                     </span>
                   </label>
-                  <input
+                  <Input
                     id={id}
                     type="number"
                     inputMode="numeric"
@@ -82,7 +89,7 @@ export function BallCalculator({ t }: { t: Dictionary["calculator"] }) {
                             : String(clamp(Number(event.target.value), max)),
                       }))
                     }
-                    className="bg-background focus-visible:ring-brand w-20 shrink-0 rounded-xl border px-3 py-2 text-right text-lg tabular-nums outline-none focus-visible:ring-2"
+                    className="w-20 shrink-0 text-right text-lg tabular-nums"
                   />
                 </div>
               );
@@ -116,6 +123,12 @@ export function BallCalculator({ t }: { t: Dictionary["calculator"] }) {
         <p className="text-muted-foreground tabular-nums">
           {t.correctTotal}: {correctTotal} / 90
         </p>
+        <a
+          href={total > 0 ? `${admission.href}?ball=${total}` : admission.href}
+          className="text-brand self-start font-semibold hover:underline"
+        >
+          {admission.text} →
+        </a>
         <Button
           variant="outline"
           className="self-start"
