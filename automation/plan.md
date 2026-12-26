@@ -25,7 +25,8 @@ Written 24 December: matematika-milliy-sertifikati-2027 [matematika milliy serti
 
 News, only if it changes something for our reader:
 
-- President's address on 25 December (not given yet when the 25 December run started), if it names something concrete for schools or admission
+- Going on to study without extra exams (address of 25 December, in yagona-davlat-imtihoni-9-11-sinf since 26 December):
+  update that post when a decree or rules come out
 - O‘qishni ko‘chirish, 10–20-yanvar: check whether the longer break moves the dates; update the existing post if so
 - Chet tili dekabr natijalari: when BMBA announces, update the existing post
 
