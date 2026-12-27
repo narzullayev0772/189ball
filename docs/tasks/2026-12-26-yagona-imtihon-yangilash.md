@@ -16,7 +16,7 @@ Done when:
 - [x] Telegram text updated (message 17 is edited, nothing new is sent)
 - [x] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
 
-Status: approved (Claude, 2026-12-26; dispatch exit 75 for researcher, writer, reviewer)
+Status: claude (no agent available, 2026-12-27 01:11)
 
 ## Review
 
