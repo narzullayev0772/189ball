@@ -32,6 +32,13 @@ Six roles (researcher, writer, librarian, frontend-dev, seo-auditor, reviewer) u
 files in `docs/tasks/`. See `docs/team.md`. Work is dispatched with `scripts/agents/dispatch.sh <role> <task>`:
 external agents first, Claude only when they are all out of quota.
 
+## Branches (owner, 2026-12-27)
+
+- `main` holds only tested work. Finished but untested work waits in `version/vX.Y.Z/release` (now `version/v1.1.0/release`), opened from `main`.
+- A finished task branch is merged into the version branch and deleted right after. The version branch goes into `main` only after the test and the
+  owner's "ok".
+- The autopilot's own content pull requests still go to `main` behind their gates (`automation/schedule-prompt.md`).
+
 ## Rules for every change
 
 - Stay inside the scope your task file gives (`docs/tasks/…`). No new dependencies unless the task lists them.
