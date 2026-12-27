@@ -27,7 +27,8 @@ News, only if it changes something for our reader:
 
 - Going on to study without extra exams (address of 25 December, in yagona-davlat-imtihoni-9-11-sinf since 26 December):
   update that post when a decree or rules come out
-- O‘qishni ko‘chirish, 10–20-yanvar: check whether the longer break moves the dates; update the existing post if so
+- O‘qishni ko‘chirish, 10–20-yanvar: post refreshed 27 December, no change of dates announced by then. Check once more
+  around 8 January
 - Chet tili dekabr natijalari: when BMBA announces, update the existing post
 
 Rewritten 25 December: milliy-sertifikat-natijalari-noyabr-2026 (title and first lines; ru had 125 impressions, 0 clicks).
