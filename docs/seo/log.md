@@ -2,6 +2,39 @@
 
 Weekly watch (`seo` skill §5). Newest entry on top. The digest reports only changes from the previous entry.
 
+## 2026-12-27 (weekly)
+
+**Change since 2026-12-23:** 42 → 52 sitemap URLs; no ranking changes; nothing broken on our side.
+
+**Indexed:** not checked. It needs Search Console, which this cloud session can't open. Last known (24 December): 27 indexed,
+15 not. WebSearch `site:` is not used any more, it was wrong before.
+
+**Live site:** sitemap 200, 52 URLs, all 52 answer HTTP 200 with their own canonical and no `noindex`. `robots.txt`: `Allow: /`,
+sitemap listed.
+
+**Rankings (WebSearch, about the top 10; it is US-based, so only a rough signal):**
+
+| Query                              | Us       | Top results                                                       |
+| ---------------------------------- | -------- | ----------------------------------------------------------------- |
+| DTM ball hisoblash                 | not seen | infoedu.uz (yo‘nalish pages); rest is DTM motorsport              |
+| калькулятор баллов ДТМ             | not seen | mentalaba.uz/ru/calculator; rest is Russian ЕГЭ                   |
+| qishki ta'til 2026-2027            | not seen | spot.uz, anhor.uz, daryo.uz, talimxabarlari.uz                    |
+| fizika milliy sertifikat 2027 (new) | not seen | infoedu.uz (3 pages), gov.uz/uzbmb, oliygoh.uz, talimxabarlari.uz |
+| milliy sertifikat 2027 jadvali … biologiya kimyo (new) | not seen | infoedu.uz, talimxabarlari.uz, oliygoh.uz, gov.uz/uzbmb |
+| школьные каникулы … весенние каникулы (new) | not seen | daryo.uz, talimxabarlari.uz, afisha.uz, anhor.uz: only spring 2026 |
+
+"milliy sertifikat dekabr 2026 imtihon" was not repeated this week.
+
+**Competitors:** for the spring break in Russian, no result found had the 2027 dates, so the school-year calendar post has an
+opening. infoedu.uz has a general page, a subject page and a practice page for physics. infoedu.uz is blocked in this session, so its pages
+were seen only in search results.
+
+**Outbound links:** 76 unique blog source URLs checked: 65 answer 200. The other 11, all on gov.uz, answer 403 to this session
+(gov.uz's own server refuses it), so they are **unverified**, not known to be broken. No textbook catalogue yet
+(`content/textbooks/` does not exist), so nothing to check there.
+
+**Problems:** none confirmed. **Fixes made:** none needed.
+
 ## 2026-12-24 (Search Console, owner's desktop session)
 
 **Correction:** the earlier entries say the site is not indexed. That came from WebSearch `site:` and is wrong. Search Console
