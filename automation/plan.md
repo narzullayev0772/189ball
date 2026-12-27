@@ -2,34 +2,37 @@
 
 Topics the autopilot writes next, top first. One line each; add "!" to force today.
 
-Week of 2026-12-23 (from news and search demand, weekly run 2026-12-23). Dates below are from talimxabarlari.uz
-(16 December); check them against BMBA before writing.
+Week of 2026-12-28 (weekly run 2026-12-27). Exam dates below were read again on talimxabarlari.uz/85456 on 27 December; check
+BMBA's channel (t.me/BaholashUz) for changes before writing.
 
-Written 23–24 December: the January language session and the whole first-half schedule are in
-milliy-sertifikat-2027-jadvali; November results (with the appeal deadline) in milliy-sertifikat-natijalari-noyabr-2026;
-grade 10 → technical college in 10-sinfdan-texnikumga-kochirish.
+Topic mix since 24 December: about 7 in 10 evergreen, 3 in 10 news (`blog` skill §1), 3–4 posts a week. The query in brackets
+is the one the post must answer. "SC" = seen in Search Console, `docs/seo/log.md` 2026-12-24.
 
-Topic mix since 24 December: about 7 in 10 evergreen, 3 in 10 news (`blog` skill §1). The query in brackets is the one the
-post must answer. "SC" = seen in Search Console, `docs/seo/log.md` 2026-12-24.
-
-Written 25 December: fizika-milliy-sertifikati-2027 [fizika milliy sertifikat 2027].
-Written 24 December: matematika-milliy-sertifikati-2027 [matematika milliy sertifikat 2027], the model for the subject posts.
+Written 23–25 December: milliy-sertifikat-2027-jadvali, 10-sinfdan-texnikumga-kochirish, matematika-milliy-sertifikati-2027 (the
+model for the subject posts), fizika-milliy-sertifikati-2027.
 
 1. O‘quv yili choraklari va ta’tillar 2026–2027 [qishki dam olish kunlari; когда закончится третья четверть; весенние каникулы 2027] SC:
-   one page for the whole year, uz + ru; link it from qishki-tatil-2026-2027
-2. DTM 189 ball test: test qanday tuzilgan, qayerda mashq qilish mumkin [dtm 189 ball test] SC
-3. Biologiya va kimyo milliy sertifikati 2027 [biologiya / kimyo milliy sertifikat 2027]: ro‘yxat 28-dekabr – 23-yanvar; two posts
-4. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
-5. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
-6. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral
+   one page for the whole year, uz + ru; link it from qishki-tatil-2026-2027. The spring dates need an official source: search
+   shows only a second-hand 21–27 March, and the longer winter break may move the quarters
+2. Biologiya milliy sertifikati 2027 [biologiya milliy sertifikat 2027]: ro‘yxat 28-dekabr – 23-yanvar, imtihon 13-fevral – 7-mart
+3. Kimyo milliy sertifikati 2027 [kimyo milliy sertifikat 2027]: same dates; publish both well before 23 January
+4. DTM 189 ball test: test qanday tuzilgan, qayerda mashq qilish mumkin [dtm 189 ball test] SC
+5. Rash modeli: milliy sertifikat bali qanday hisoblanadi [milliy sertifikat ball qanday hisoblanadi]: BMBA says the method did not
+   change, only how scores from 75 up are shown (talimxabarlari.uz/86104, 27 December); link it from the subject posts
+6. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
+7. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
+8. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral, so late January is early enough
 
-News, only if it changes something for our reader:
+Updates to old posts (for days without a new post):
 
-- Going on to study without extra exams (address of 25 December, in yagona-davlat-imtihoni-9-11-sinf since 26 December):
-  update that post when a decree or rules come out
-- O‘qishni ko‘chirish, 10–20-yanvar: post refreshed 27 December, no change of dates announced by then. Check once more
-  around 8 January
-- Chet tili dekabr natijalari: when BMBA announces, update the existing post
+- boshlangich-sinf-oqituvchilari-milliy-sertifikat-natija: results are now expected 6–7 January (talimxabarlari.uz/86078,
+  27 December); the post says 31 December or 6 January at the latest, by our own count. Update again when they are out
+- milliy-sertifikat-2027-jadvali: from 29 December the January language sign-up is over; the title description and first lines
+  still lead with it. First check whether BMBA extended it
+- O‘qishni ko‘chirish, 10–20-yanvar: check once more around 8 January for a change of dates
+- Chet tili dekabr natijalari: the speaking part runs to about 30 December; when BMBA announces, update the existing post
+- Going on to study without extra exams (address of 25 December, in yagona-davlat-imtihoni-9-11-sinf): update when a decree or
+  rules come out
 
 Rewritten 25 December: milliy-sertifikat-natijalari-noyabr-2026 (title and first lines; ru had 125 impressions, 0 clicks).
 Check its clicks in Search Console in mid-January.
