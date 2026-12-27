@@ -14,7 +14,14 @@ Archetypes: blog Qadam-baqadam, deadline hook (last 2: Taqqoslash, Javob-birinch
 (last 2: Eslatma, Mif vs fakt).
 Done when:
 
-- [ ] Fact sheet; each fact with a URL
-- [ ] uz + ru: title answered in the first 2–3 sentences, 3–5 internal links, no body source list
-- [ ] Telegram text rewritten (message 15 is edited, nothing new is sent)
-- [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
+- [x] Fact sheet; each fact with a URL
+- [x] uz + ru: title answered in the first 2–3 sentences, 3–5 internal links, no body source list
+- [x] Telegram text rewritten (message 15 is edited, nothing new is sent)
+- [x] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
+
+Status: approved (Claude, 2026-12-27; dispatch exit 75, no external agent)
+
+## Review
+
+Separate reviewer subagent, verdict "fix": the second transfer reason was too wide (spouse or minor child only, not any
+relative), and dispatch had overwritten yesterday's task status. Both fixed, and all ten optional points applied.
