@@ -12,9 +12,14 @@ Archetypes: blog Taqvim, number hook (last 2: Qadam-baqadam, Javob-birinchi; las
 Telegram Raqam, number hook (last 2: Mini-vaziyat, Mif vs fakt; last 3 hooks: situation, contrast, contrast).
 Done when:
 
-- [ ] Fact sheet; each fact with a URL
-- [ ] uz + ru: title answered in the first 2–3 sentences, 3–5 internal links, spring dates marked as the standing rule
-- [ ] Telegram text written
-- [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
+- [x] Fact sheet; each fact with a URL
+- [x] uz + ru: title answered in the first 2–3 sentences, 3–5 internal links, spring dates marked as the standing rule
+- [x] Telegram text written
+- [x] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
 
-Status: claude (no agent available, 2026-12-28 01:13)
+Status: approved (Claude, 2026-12-28; dispatch exit 75, no external agent)
+
+## Review
+
+Separate reviewer subagent, verdict "fix": the link promised a reason the winter article does not give, Telegram said the
+holidays are in the table, 17 May was stated as certain. All three fixed, plus two optional points.
