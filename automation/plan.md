@@ -10,21 +10,21 @@ is the one the post must answer. "SC" = seen in Search Console, `docs/seo/log.md
 
 Written 23–25 December: milliy-sertifikat-2027-jadvali, 10-sinfdan-texnikumga-kochirish, matematika-milliy-sertifikati-2027 (the
 model for the subject posts), fizika-milliy-sertifikati-2027.
+Written 28 December: oquv-yili-choraklari-2026-2027 (1 of 4 posts this week).
 
-1. O‘quv yili choraklari va ta’tillar 2026–2027 [qishki dam olish kunlari; когда закончится третья четверть; весенние каникулы 2027] SC:
-   one page for the whole year, uz + ru; link it from qishki-tatil-2026-2027. The spring dates need an official source: search
-   shows only a second-hand 21–27 March, and the longer winter break may move the quarters
-2. Biologiya milliy sertifikati 2027 [biologiya milliy sertifikat 2027]: ro‘yxat 28-dekabr – 23-yanvar, imtihon 13-fevral – 7-mart
-3. Kimyo milliy sertifikati 2027 [kimyo milliy sertifikat 2027]: same dates; publish both well before 23 January
-4. DTM 189 ball test: test qanday tuzilgan, qayerda mashq qilish mumkin [dtm 189 ball test] SC
-5. Rash modeli: milliy sertifikat bali qanday hisoblanadi [milliy sertifikat ball qanday hisoblanadi]: BMBA says the method did not
+1. Biologiya milliy sertifikati 2027 [biologiya milliy sertifikat 2027]: ro‘yxat 28-dekabr – 23-yanvar, imtihon 13-fevral – 7-mart
+2. Kimyo milliy sertifikati 2027 [kimyo milliy sertifikat 2027]: same dates; publish both well before 23 January
+3. DTM 189 ball test: test qanday tuzilgan, qayerda mashq qilish mumkin [dtm 189 ball test] SC
+4. Rash modeli: milliy sertifikat bali qanday hisoblanadi [milliy sertifikat ball qanday hisoblanadi]: BMBA says the method did not
    change, only how scores from 75 up are shown (talimxabarlari.uz/86104, 27 December); link it from the subject posts
-6. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
-7. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
-8. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral, so late January is early enough
+5. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
+6. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
+7. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral, so late January is early enough
 
 Updates to old posts (for days without a new post):
 
+- oquv-yili-choraklari-2026-2027: the spring dates (21–27 March) are the standing rule. Look for a ministry notice in early and
+  mid-March (in 2026 it came two days ahead) and update the post and Telegram message 28
 - boshlangich-sinf-oqituvchilari-milliy-sertifikat-natija: results are now expected 6–7 January (talimxabarlari.uz/86078,
   27 December); the post says 31 December or 6 January at the latest, by our own count. Update again when they are out
 - milliy-sertifikat-2027-jadvali: from 29 December the January language sign-up is over; the title description and first lines
