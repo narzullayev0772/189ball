@@ -20,13 +20,14 @@ async function loadFont(family: string, weight: number, text: string) {
 // Home uses the hero title; other pages pass their own title and description.
 export async function renderOgImage(
   locale: Locale,
-  page?: { title: string; description: string },
+  page?: { title: string; description: string; eyebrow?: string },
 ) {
   const t = dictionaries[locale];
   const heading = page?.title ?? t.hero.title;
   const text = page?.description ?? t.meta.description;
+  const eyebrow = page?.eyebrow ?? t.hero.eyebrow;
   const display = "189" + heading;
-  const body = t.hero.eyebrow + text + "189ball.uz";
+  const body = eyebrow + text + "189ball.uz";
 
   return new ImageResponse(
     <div
@@ -52,7 +53,7 @@ export async function renderOgImage(
         >
           189
         </div>
-        <div style={{ fontSize: 28, color: "#a3a3a3" }}>{t.hero.eyebrow}</div>
+        <div style={{ fontSize: 28, color: "#a3a3a3" }}>{eyebrow}</div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
         <div

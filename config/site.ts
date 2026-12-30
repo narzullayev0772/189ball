@@ -17,6 +17,9 @@ export const siteConfig = {
   betaOptInUrl: "https://play.google.com/apps/testing/uz.ball189.ball189",
   // Where the passing scores come from (scripts/content/passing-scores.mjs).
   passingScoresSource: "https://data.egov.uz/data/611122b5db32b99538e08274",
+  // Where a teacher buys a package (/ustoz/): a t.me address, the page adds the message text; and the phone.
+  teacherSalesUrl: "https://t.me/alisher_nv",
+  teacherSalesPhone: "+998900850772",
   // Public contact, also the Google Play listing's contact email.
   contactEmail: "alishernarzullayev7777@gmail.com",
   // Site pages besides home and legal (uz path; ru gets the /ru prefix).
@@ -25,6 +28,7 @@ export const siteConfig = {
     admission: "/ballim-bilan-qayerga-kiraman/",
     blog: "/blog/",
     install: "/install/",
+    teachers: "/ustoz/",
   },
   // A path starting with "/" is a page of this site and gets the locale prefix (/ru/...).
   legal: {
