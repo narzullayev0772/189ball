@@ -5,6 +5,7 @@ import { siteConfig } from "@/config/site";
 import type { Post } from "@/lib/blog/posts";
 import { dictionaries, type Locale, localeHref, localePath } from "@/locales";
 import { legal } from "@/locales/legal";
+import { teachers } from "@/locales/teachers";
 
 const OG_LOCALE: Record<Locale, string> = { uz: "uz_UZ", ru: "ru_RU" };
 
@@ -108,6 +109,14 @@ export function buildAdmissionMetadata(locale: Locale): Metadata {
     locale,
     siteConfig.pages.admission,
     dictionaries[locale].admission.meta,
+  );
+}
+
+export function buildTeachersMetadata(locale: Locale): Metadata {
+  return buildPageMetadata(
+    locale,
+    siteConfig.pages.teachers,
+    teachers[locale].meta,
   );
 }
 

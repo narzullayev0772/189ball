@@ -1,5 +1,6 @@
 import { type LegalKey, siteConfig } from "@/config/site";
 import { type Dictionary, type Locale, localeHref } from "@/locales";
+import { teachers } from "@/locales/teachers";
 
 import { Footer, FooterBottom } from "../ui/footer";
 
@@ -34,6 +35,12 @@ export default function FooterSection({
                 className="hover:text-foreground transition-colors"
               >
                 {t.admission.breadcrumb}
+              </a>
+              <a
+                href={localeHref(locale, siteConfig.pages.teachers)}
+                className="hover:text-foreground transition-colors"
+              >
+                {teachers[locale].footerLink}
               </a>
               <a
                 href={siteConfig.telegramUrl}

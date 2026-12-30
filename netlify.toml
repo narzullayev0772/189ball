@@ -80,3 +80,13 @@
   for = "/ru/ballim-bilan-qayerga-kiraman/opengraph-image-*"
   [headers.values]
     Content-Type = "image/png"
+
+[[headers]]
+  for = "/ustoz/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
+
+[[headers]]
+  for = "/ru/ustoz/opengraph-image-*"
+  [headers.values]
+    Content-Type = "image/png"
