@@ -22,8 +22,6 @@ Written 28–30 December: oquv-yili-choraklari-2026-2027, biologiya-milliy-serti
 
 Updates to old posts (for days without a new post):
 
-- FIRST on 31 December: PR #63 was merged but not live at 01:36 UTC. If the site is up to date, run the two commands in
-  automation/log/2026-12-30.md (Telegram, IndexNow), then delete this line
 - oquv-yili-choraklari-2026-2027: the spring dates (21–27 March) are the standing rule. Look for a ministry notice in early and
   mid-March (in 2026 it came two days ahead) and update the post and Telegram message 28
 - boshlangich-sinf-oqituvchilari-milliy-sertifikat-natija: says 6–7 January since 30 December. Update again when results are out
