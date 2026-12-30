@@ -15,9 +15,15 @@ Telegram Eslatma, direct-instruction hook (last 2: Savol, Raqam; last 3 hooks: q
 Must differ from the biology post: the angle is time (100 minutes for 40 tasks, 80 for 3) and a worked written solution.
 Done when:
 
-- [ ] Fact sheet; each fact with a URL, official vs news marked
-- [ ] uz + ru post, 300–900 words, title ≤ 60, description 120–160, 3–5 internal links
-- [ ] Telegram text, 300–900 chars, one link
-- [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
+- [x] Fact sheet; each fact with a URL, official vs news marked
+- [x] uz + ru post, 300–900 words, title ≤ 60, description 120–160, 3–5 internal links
+- [x] Telegram text, 300–900 chars, one link
+- [x] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
 
 Status: claude (no agent available, 2026-12-30 01:14)
+
+## Review
+
+Separate reviewer subagent, verdict "fix". Three must-fix points applied: an unsourced "may shift by a day or two" in the
+teachers' post, the removal rule covers books and tables too (not only a calculator), BMBA is named where it first appears.
+All optional points applied (worked example explained step by step, link to the voice chat, "curriculum" in the biology post).
