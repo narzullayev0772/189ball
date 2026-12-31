@@ -14,8 +14,13 @@ Archetypes: blog Raqamlarda, question hook (last 2: Javob-birinchi, Vaziyat; las
 Telegram: message 28 is edited (stays Raqam), nothing new is sent.
 Done when:
 
-- [ ] Fact sheet; each fact with a URL
-- [ ] uz + ru: title answered in the first 2–3 sentences, 3–5 internal links, no body source list
-- [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
+- [x] Fact sheet; each fact with a URL
+- [x] uz + ru: title answered in the first 2–3 sentences, 3–5 internal links, no body source list
+- [x] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
 
-Status: claude (no agent available, 2026-12-31 01:14)
+Status: approved (Claude, 2026-12-31; dispatch exit 75, no external agent)
+
+## Review
+
+Separate reviewer subagent, verdict "fix". Three must-fix points applied: the exam time is dated to 2025, the BMBA samples are not
+called "not for DTM", and the Telegram text no longer counts the extra days off. All optional points applied.
