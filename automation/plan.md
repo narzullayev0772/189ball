@@ -12,18 +12,22 @@ Written 23–25 December: milliy-sertifikat-2027-jadvali, 10-sinfdan-texnikumga-
 model for the subject posts), fizika-milliy-sertifikati-2027.
 Written 28–30 December: oquv-yili-choraklari-2026-2027, biologiya-milliy-sertifikati-2027, kimyo-milliy-sertifikati-2027
 (3 of 4 posts this week).
+Updated 31 December instead of a new page: dtm-ball-hisoblash-formulasi, now the page for [dtm 189 ball test] SC.
 
-1. DTM 189 ball test: test qanday tuzilgan, qayerda mashq qilish mumkin [dtm 189 ball test] SC
-2. Rash modeli: milliy sertifikat bali qanday hisoblanadi [milliy sertifikat ball qanday hisoblanadi]: BMBA says the method did not
+1. Rash modeli: milliy sertifikat bali qanday hisoblanadi [milliy sertifikat ball qanday hisoblanadi]: BMBA says the method did not
    change, only how scores from 75 up are shown (talimxabarlari.uz/86104, 27 December); link it from the subject posts
-3. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
-4. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
-5. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral, so late January is early enough
+2. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
+3. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
+4. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral, so late January is early enough
 
 Updates to old posts (for days without a new post):
 
 - oquv-yili-choraklari-2026-2027: the spring dates (21–27 March) are the standing rule. Look for a ministry notice in early and
   mid-March (in 2026 it came two days ahead) and update the post and Telegram message 28
+- oquv-yili-choraklari-2026-2027, days off: Eid is expected about 9 March and 16 May; correct both paragraphs when the exact days are
+  announced. Around May, check whether schools work on Saturday 22 May (decree PF-286 swaps it for 19 May)
+- dtm-ball-hisoblash-formulasi: when the 2027/2028 test criteria are approved (spring), update the numbers. The 180 minutes come from
+  a second-hand 2025 source, look for an official one
 - boshlangich-sinf-oqituvchilari-milliy-sertifikat-natija: says 6–7 January since 30 December. Update again when results are out
 - BMBA voice chat of 29 December (t.me/BaholashUz/12678, 1 h 26 min): only the list of questions is readable here, no written
   answers yet. Look for a recap in the news. Minutes that matter: 31:31 and 51:14 (chemistry, biology: format, number of tasks),
