@@ -14,9 +14,15 @@ Archetypes: blog Savol-javob, number hook (last 2: Raqamlarda, Javob-birinchi; l
 Telegram Mif vs fakt, contrast hook (last 2: Eslatma, Savol; last 3 hooks: instruction, question, number).
 Done when:
 
-- [ ] Fact sheet; each fact with a URL, official vs news marked
-- [ ] uz + ru post, 300–900 words, title ≤ 60, description 120–160, 3–5 internal links
-- [ ] Telegram text, 300–900 chars, one link
-- [ ] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
+- [x] Fact sheet; each fact with a URL, official vs news marked
+- [x] uz + ru post, 300–900 words, title ≤ 60, description 120–160, 3–5 internal links
+- [x] Telegram text, 300–900 chars, one link
+- [x] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
 
-Status: claude (no agent available, 2027-01-01 01:13)
+Status: approved (Claude, 2027-01-01; dispatch exit 75, no external agent)
+
+## Review
+
+Separate reviewer subagent, verdict "fix". Four must-fix points applied: no claim that other candidates can't affect a score, the appeal
+periods start where BMBA counts them from, A+ is "more than 70" everywhere, the agency's Russian name. Optional points applied, except
+replacing the chemistry source (already used in the chemistry post).

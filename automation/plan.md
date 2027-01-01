@@ -12,13 +12,12 @@ Written 23–25 December: milliy-sertifikat-2027-jadvali, 10-sinfdan-texnikumga-
 model for the subject posts), fizika-milliy-sertifikati-2027.
 Written 28–30 December: oquv-yili-choraklari-2026-2027, biologiya-milliy-sertifikati-2027, kimyo-milliy-sertifikati-2027
 (3 of 4 posts this week).
+Written 1 January: milliy-sertifikat-ball-qanday-hisoblanadi (Rasch model; 4 of 4 posts this week, next new post from Monday 4 January).
 Updated 31 December instead of a new page: dtm-ball-hisoblash-formulasi, now the page for [dtm 189 ball test] SC.
 
-1. Rash modeli: milliy sertifikat bali qanday hisoblanadi [milliy sertifikat ball qanday hisoblanadi]: BMBA says the method did not
-   change, only how scores from 75 up are shown (talimxabarlari.uz/86104, 27 December); link it from the subject posts
-2. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
-3. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
-4. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral, so late January is early enough
+1. Milliy sertifikat ball → DTM ball: sertifikat qabulda qanday hisoblanadi [milliy sertifikat necha ball beradi] (links to /ball-hisoblash/)
+2. Majburiy fanlar bloki: 3 × 10 savol × 1,1 ball = 33 — qayerda ball yo‘qotiladi [majburiy fanlar dtm]
+3. Ona tili milliy sertifikati 2027 [ona tili milliy sertifikat 2027]: ro‘yxat 5–20-fevral, so late January is early enough
 
 Updates to old posts (for days without a new post):
 
