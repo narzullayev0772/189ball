@@ -35,7 +35,11 @@ Updates to old posts (for days without a new post):
 - milliy-sertifikat-2027-jadvali: from 12 January the first lines
   must lead with biology and chemistry (physics sign-up closes 11 January)
 - O‘qishni ko‘chirish, 10–20-yanvar: check once more around 8 January for a change of dates
-- Chet tili dekabr natijalari: the speaking part runs to about 30 December; when BMBA announces, update the existing post
+- chet-tili-milliy-sertifikat-dekabr-2026: rewritten 2 January as "when do the results come out" (about 6 January, our count). When
+  BMBA announces them (#Natija_chet_tili), put the real date and appeal period first, and edit message 16. After 9 January drop the
+  February sign-up advice
+- milliy-sertifikat-dekabr-2026: still speaks of the December exams as ahead. Rewrite it around the results (21 working days; the mother
+  tongue exam ends 6 January)
 - Going on to study without extra exams (address of 25 December, in yagona-davlat-imtihoni-9-11-sinf): update when a decree or
   rules come out
 
