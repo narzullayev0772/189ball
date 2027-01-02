@@ -17,3 +17,9 @@ Done when:
 - [x] uz + ru, title ≤ 60, description 120–160, 3–5 internal links
 - [x] node scripts/content/check-posts.mjs origin/main passes; pnpm seo passes
 
+Status: approved (Claude, 2027-01-02; dispatch exit 75, no external agent)
+
+## Review
+
+Separate reviewer subagent, verdict "fix". Applied: one table instead of two, a source for the 93 and 63 points, "state universities" in
+the B1 rule. Optional points applied too: one week is the upper limit, and February doesn't have every language.
